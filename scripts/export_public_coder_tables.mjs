@@ -1,0 +1,36 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+for (const input of process.argv.slice(2)) {
+ const {source,kind,rows}=JSON.parse(await fs.readFile(input,'utf8'));
+ const wb=Workbook.create(),info=wb.worksheets.add('About'),data=wb.worksheets.add('Coding');
+ info.showGridLines=false;data.showGridLines=false;
+ const notes=[['XAI-SER independent coding',`${kind} coder`],['Paired studies',rows.length-1],['Synthesis studies',67],['Missing paired study','M-0814'],['Content','Initial categorical codes before adjudication'],['Omitted','Evidence locators, reviewer notes and priority flags'],['Source',source]];
+ info.getRange('A1:B7').values=notes;
+ info.getRange('A1:B7').format={font:{name:'Arial',size:11},verticalAlignment:'center',rowHeight:30};
+ info.getRange('A1:A7').format={font:{bold:true,color:'#355F3B'},columnWidth:29};
+ info.getRange('B1:B7').format={columnWidth:73,wrapText:true};
+ data.getRangeByIndexes(0,0,rows.length,18).values=rows;
+ data.getRange(`A1:R${rows.length}`).format={font:{name:'Arial',size:11},wrapText:true,verticalAlignment:'center',rowHeight:72};
+ data.getRange('A1:R1').format={fill:'#355F3B',font:{bold:true,color:'#FFFFFF'},rowHeight:75,horizontalAlignment:'center'};
+ data.getRange('A:A').format.columnWidth=13; data.getRange('B:B').format.columnWidth=9;
+ data.getRange('C:C').format.columnWidth=60;data.getRange('D:D').format.columnWidth=39;
+ data.getRange('E:R').format.columnWidth=29;
+ data.getRange(`B2:B${rows.length}`).setNumberFormat('0');
+ data.freezePanes.freezeRows(1);
+ wb.recalculate();
+ const check=await wb.inspect({kind:'table',range:'Coding!A1:C3',tableMaxRows:3,tableMaxCols:3,maxChars:1000});
+ console.log(kind,check.ndjson);
+ const scan=await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#NUM!',options:{useRegex:true,maxResults:10},maxChars:500});
+ console.log(scan.ndjson);
+ const preview=await wb.render({sheetName:'Coding',range:'A1:G5',scale:1,format:'png'});
+ await fs.writeFile(path.join(root,`../${kind}_coding_preview.png`),new Uint8Array(await preview.arrayBuffer()));
+ const about=await wb.render({sheetName:'About',range:'A1:B7',scale:1,format:'png'});
+ await fs.writeFile(path.join(root,`../${kind}_about_preview.png`),new Uint8Array(await about.arrayBuffer()));
+ const out=await SpreadsheetFile.exportXlsx(wb);
+ await out.save(path.join(root,`public/downloads/XAI_SER_${kind}_Coder_Coding_Public.xlsx`));
+ await fs.rm(path.join(root,`public/downloads/XAI_SER_${kind}_Coder_Coding_Public.xlsx.inspect.ndjson`),{force:true});
+ console.log(`Exported ${kind}: ${rows.length-1} rows`);
+}

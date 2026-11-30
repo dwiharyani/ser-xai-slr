@@ -1,25 +1,72 @@
 {
-  "snapshot": "2026-11-17",
+  "snapshot": "2026-11-30",
+  "primaryWorkbook": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
+  "qaWorkbook": "XAI_SER_QA_Fix_Final.xlsx",
   "sourceFiles": [
     {
       "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
-      "sha256": "e65d56cb3d29425d845b1d68a2dfd6dcd37b5cd7690ca0874438fb0e0d99f19e"
+      "sha256": "baa17f42ee47c7d93a5c502d6820d12a38c63882a56f71717fcb470312212e12"
     },
     {
       "file": "XAI_SER_QA_Fix_Final.xlsx",
-      "sha256": "8c9208be3785ac9f552a699861c7d9d0ed15eb29e084c6e2a2f4c4753174907d"
+      "sha256": "ec694f480aa482dc1530a94597127b305a2c47c80f4775e5ea8a72096796c3b7"
     },
     {
       "file": "XAI_SER_Screening_597_Full.xlsx",
-      "sha256": "c54de6e7fb81c6cbdbbbb052765e05210fee10a7e7c9d08b243fc22e09e5d79a"
-    },
-    {
-      "file": "records_2021_2026.csv",
-      "sha256": "e37cb4ac9a35195a141a4c90c060fd1e7b32aa2bdbc06ebe35bc9cb7ab602a3e"
+      "sha256": "8a6dca0c20c1fab0a93b5ea8b63cd6cf2012658f34237d7e4d163b93ce689d45"
     }
   ],
-  "primaryWorkbook": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
-  "qaWorkbook": "XAI_SER_QA_Fix_Final.xlsx",
-  "scope": "Speech-derived acoustic or linguistic evidence, or both",
-  "privacy": "Abstracts and third-party full-text PDFs are not redistributed via the website."
+  "scope": "Emotion recognition from speech audio, alone or together with a transcript of the same speech. Explanations may refer to acoustic evidence, lexical evidence, or both. Transcript-only models are excluded.",
+  "privacy": "No full abstracts, third-party article PDFs or independent-reviewer free-text notes are redistributed.",
+  "reconciliations": [
+    {
+      "kind": "QA summary total",
+      "id": "M-0016",
+      "detail": "Eligibility: 7; criterion-level QA: 6.5. Public total uses Q1–Q7."
+    },
+    {
+      "kind": "QA summary total",
+      "id": "M-0106",
+      "detail": "Eligibility: 6.5; criterion-level QA: 6.0. Public total uses Q1–Q7."
+    },
+    {
+      "kind": "Citation metadata",
+      "id": "Citation screening",
+      "detail": "453 of 636 screened citation records have no title recorded. Abstracts are absent from the citation archive. Historical decisions are retained without inventing missing metadata."
+    },
+    {
+      "kind": "Source reconciliation",
+      "id": "Citation search row 22; Search log row 11",
+      "detail": "These source rows retain first-round values (5 included studies; 1,450 links). Current eligibility, PRISMA and record-level citation rows establish 8 included citation studies and 1,499 links across 7 and 29 November 2026. Public totals use those current rows."
+    },
+    {
+      "kind": "Source packages",
+      "id": "67-study manuscript and supplementary data",
+      "detail": "The corrected XAI_SER_Manuscript_Source_67_Studies.zip and XAI_SER_Supplementary_Data_67_Studies.zip are the authoritative release packages."
+    },
+    {
+      "kind": "Study versus report",
+      "id": "M-0038 / M-0444",
+      "detail": "68 passing reports represent 67 studies. Companion M-0038 is merged with M-0444 in study-level synthesis."
+    },
+    {
+      "kind": "Agreement denominator",
+      "id": "M-0814",
+      "detail": "67 studies are synthesized; 66 have paired independent coding in the supplied files. M-0814 is absent from the paired coding set."
+    }
+  ],
+  "sourcePackages": [
+    {
+      "file": "XAI_SER_Manuscript_Source_67_Studies.zip",
+      "sha256": "d57cb7ccca3fe709b66373d62cffd123c7563f19ab8ba9d84bf69cd6655847c9"
+    },
+    {
+      "file": "XAI_SER_Supplementary_Data_67_Studies.zip",
+      "sha256": "b9c5b577e06fd2f209ac97b269bde087c01ee1ce46399bb303e2c108a6de23b2"
+    }
+  ],
+  "agreementSource": {
+    "file": "XAI_SER_Inter_Rater_Reliability_66_Studies.xlsx",
+    "sha256": "17e60851f44e4bd19f186b7a861aac3942f8178174eaa5a53828500d6179a21a"
+  }
 }

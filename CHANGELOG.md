@@ -1,3 +1,12 @@
+## 30 November 2026 — Corrected 67-study source packages
+
+- Updated current data to 1,233 screened records, 89 assessed reports, 71 QA appraisals, 68 passing reports and 67 studies.
+- Included both citation-search rounds and retained the source audit for two first-round summary cells.
+- Updated all 11 figures from the corrected manuscript ZIP, including vector PDFs and a numeric citation index for Figure 11.
+- Updated 66 paired coding records, 14 agreement measures and 56 recorded differences; identified M-0814 as outside paired agreement.
+- Corrected audio/transcript scope and kept Acoustic, Acoustic and lexical, and Lexical explanation categories separate.
+- Updated source-driven downloads and documentation, preserving the existing design, navigation and GitHub Pages workflow.
+
 ## 17 November 2026 — Supplementary data reconciliation (86 assessed reports)
 
 - Synchronized the 597-record database screening, full-text/QA, final taxonomy and 61-study agreement outputs with the newly supplied four-workbook supplementary archive.

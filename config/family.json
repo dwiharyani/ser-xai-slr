@@ -12,7 +12,6 @@
     "Grad-CAM++",
     "Integrated Gradients",
     "DeepLIFT",
-    "Gradient attribution",
     "Layer-wise Relevance Propagation (LRP)"
   ],
   "Model-internal inspection": [
@@ -22,7 +21,8 @@
     "Decision coefficients",
     "Tree importance",
     "Layer probing",
-    "TCAV"
+    "TCAV",
+    "Class model visualisation"
   ],
   "Generative, contrastive or example-based": [
     "Generated rationale",

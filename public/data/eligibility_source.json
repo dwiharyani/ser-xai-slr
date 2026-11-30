@@ -11,28 +11,30 @@
     "year": 2025,
     "doi": "10.1109/NCIM65934.2025.11160160",
     "route": "Database and archive search",
+    "citationKey": "xaiserS23",
     "studyFamily": "M-0001",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 5
     }
   },
   {
     "id": "M-0002",
-    "decision": "Exclude",
-    "gate": "Fail",
-    "total": 3.0,
-    "reasonCode": "Q",
-    "rationale": "QA total 3/7, below the threshold of 4. A local explanation is shown for an identified angry test utterance. Anonymous input indices do not support claims about named acoustic cues.",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 4.0,
+    "reasonCode": "IN",
+    "rationale": "LIME explains an identified angry test utterance of the LSTM (Fig. 3); the weights refer to anonymous flattened input indices such as feature_32963, and no train/test procedure is reported.",
     "locator": "PDF 5, Fig 3 and accompanying example",
     "title": "Speech Emotion Recognition with Explainable AI: Enhancing Transparency in Emotion Recognition Systems",
     "year": 2025,
     "doi": "10.1109/OTCON65728.2025.11071221",
     "route": "Database and archive search",
+    "citationKey": "xaiserS32",
     "studyFamily": "M-0002",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 6
     }
@@ -49,9 +51,10 @@
     "year": 2025,
     "doi": "10.1109/ICASSP49660.2025.10889825",
     "route": "Database and archive search",
+    "citationKey": "xaiserS26",
     "studyFamily": "M-0003",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 7
     }
@@ -68,9 +71,10 @@
     "year": 2026,
     "doi": "10.1109/AICCONF69182.2026.11600714",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0005",
     "studyFamily": "M-0005",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 8
     }
@@ -87,9 +91,10 @@
     "year": 2026,
     "doi": "10.1109/ICIRCA69024.2026.11570588",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0007",
     "studyFamily": "M-0007",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 9
     }
@@ -106,9 +111,10 @@
     "year": 2026,
     "doi": "10.1109/icassp55912.2026.11464563",
     "route": "Database and archive search",
+    "citationKey": "xaiserS42",
     "studyFamily": "M-0009",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 10
     }
@@ -119,15 +125,16 @@
     "gate": "Not applied",
     "total": null,
     "reasonCode": "X2",
-    "rationale": "Audio-transcript system with a described SHAP module; Results report accuracy and a confusion matrix (Fig. 4.1) only. Speech-text setting is eligible, but no explanatory output is shown.",
+    "rationale": "Audio-transcript system with a described SHAP module; the Results state in prose that SHAP links pitch features and MFCCs to high-arousal emotions, but report only accuracy and a confusion matrix (Fig. 4.1), with no explanatory output. The example with contribution percentages in the method section (Sec. III-D) is a template, and no feature or value is reported for the evaluated model.",
     "locator": "PDF 6, Table I and Fig 4.1",
     "title": "Graph Neural Network-Based Speech Emotion Recognition for Emotion-Aware Support",
     "year": 2026,
     "doi": "10.1109/MPCON69668.2026.11508484",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0010",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 11
     }
@@ -144,9 +151,10 @@
     "year": 2025,
     "doi": "10.1109/DSIT67006.2025.11389981",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0013",
     "studyFamily": "M-0013",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 12
     }
@@ -163,9 +171,10 @@
     "year": 2021,
     "doi": null,
     "route": "Database and archive search",
+    "citationKey": "xaiserS01",
     "studyFamily": "M-0016",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 13
     }
@@ -182,9 +191,10 @@
     "year": 2024,
     "doi": "10.1109/IS61756.2024.10705229",
     "route": "Database and archive search",
+    "citationKey": "xaiserS15",
     "studyFamily": "M-0017",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 14
     }
@@ -201,9 +211,10 @@
     "year": 2026,
     "doi": "10.1109/IICAI70155.2026.11620846",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0018",
     "studyFamily": "M-0018",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 15
     }
@@ -220,9 +231,10 @@
     "year": 2026,
     "doi": "10.1109/JSTSP.2026.3652299",
     "route": "Database and archive search",
+    "citationKey": "xaiserS41",
     "studyFamily": "M-0019",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 16
     }
@@ -239,9 +251,10 @@
     "year": 2023,
     "doi": "10.1109/ICACTE59887.2023.10335104",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0022",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 17
     }
@@ -258,9 +271,10 @@
     "year": 2025,
     "doi": "10.1109/ACCESS.2025.3622161",
     "route": "Database and archive search",
+    "citationKey": "xaiserS20",
     "studyFamily": "M-0029",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 18
     }
@@ -277,9 +291,10 @@
     "year": 2024,
     "doi": "10.1109/ACCAI61061.2024.10601715",
     "route": "Database and archive search",
+    "citationKey": "xaiserS16",
     "studyFamily": "M-0031",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 19
     }
@@ -296,9 +311,10 @@
     "year": 2026,
     "doi": "10.1109/ACCESS.2026.3681238",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0037",
     "studyFamily": "M-0037",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 20
     }
@@ -315,9 +331,10 @@
     "year": 2023,
     "doi": "10.1109/ICMLA58977.2023.00081",
     "route": "Database and archive search",
+    "citationKey": "xaiserS09",
     "studyFamily": "FB-01",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 21
     }
@@ -334,9 +351,10 @@
     "year": 2024,
     "doi": "10.1109/ICACC63692.2024.10845528",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0046",
     "studyFamily": "M-0046",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 22
     }
@@ -353,9 +371,10 @@
     "year": 2026,
     "doi": "10.1109/MetroInd4.0IoT69397.2026.11653136",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0049",
     "studyFamily": "M-0049",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 23
     }
@@ -372,9 +391,10 @@
     "year": 2021,
     "doi": "10.1109/ICICIS52592.2021.9694246",
     "route": "Database and archive search",
+    "citationKey": "xaiserS02",
     "studyFamily": "M-0057",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 24
     }
@@ -391,9 +411,10 @@
     "year": 2025,
     "doi": "10.1109/ISCIPT67144.2025.11265207",
     "route": "Database and archive search",
+    "citationKey": "xaiserS22",
     "studyFamily": "M-0065",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 25
     }
@@ -410,9 +431,10 @@
     "year": 2026,
     "doi": "10.1109/TCSS.2026.3692891",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0068",
     "studyFamily": "M-0068",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 26
     }
@@ -429,9 +451,10 @@
     "year": 2024,
     "doi": "10.1109/TASLP.2024.3507562",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0071",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 27
     }
@@ -448,9 +471,10 @@
     "year": 2024,
     "doi": "10.1109/ICIT58233.2024.10540745",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0073",
     "studyFamily": "M-0073",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 28
     }
@@ -467,9 +491,10 @@
     "year": 2024,
     "doi": "10.1109/ACIIW63320.2024.00052",
     "route": "Database and archive search",
+    "citationKey": "xaiserS11",
     "studyFamily": "M-0075",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 29
     }
@@ -486,9 +511,10 @@
     "year": 2023,
     "doi": "10.1109/ACIIW59127.2023.10388158",
     "route": "Database and archive search",
+    "citationKey": "xaiserS08",
     "studyFamily": "M-0076",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 30
     }
@@ -505,9 +531,10 @@
     "year": 2026,
     "doi": "10.1109/icassp55912.2026.11464049",
     "route": "Database and archive search",
+    "citationKey": "xaiserS34",
     "studyFamily": "M-0086",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 31
     }
@@ -524,9 +551,10 @@
     "year": 2025,
     "doi": "10.1109/ICSPIS68676.2025.11551721",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0147",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 32
     }
@@ -543,9 +571,10 @@
     "year": 2026,
     "doi": "10.1109/TASLPRO.2026.3693971",
     "route": "Database and archive search",
+    "citationKey": "xaiserS40",
     "studyFamily": "M-0168",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 33
     }
@@ -562,9 +591,10 @@
     "year": 2025,
     "doi": "10.1109/LSP.2025.3532218",
     "route": "Database and archive search",
+    "citationKey": "xaiserS28",
     "studyFamily": "M-0208",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 34
     }
@@ -581,9 +611,10 @@
     "year": 2025,
     "doi": "10.21437/Interspeech.2025-1979",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0284",
     "studyFamily": "M-0284",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 35
     }
@@ -600,9 +631,10 @@
     "year": 2023,
     "doi": "10.1080/24751839.2023.2187278",
     "route": "Database and archive search",
+    "citationKey": "xaiserS10",
     "studyFamily": "M-0311",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 36
     }
@@ -619,9 +651,10 @@
     "year": 2025,
     "doi": "10.1587/transinf.2024EDL8083",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0312",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 37
     }
@@ -632,34 +665,36 @@
     "gate": "Not applied",
     "total": null,
     "reasonCode": "X2",
-    "rationale": "Descriptor generation is evaluated with caption metrics on EMOSEC; no generated descriptor is shown for an evaluated SER prediction.",
+    "rationale": "Descriptor generation is evaluated with caption metrics on EMOSEC; Fig. 1 (architecture schematic) contains one illustrative descriptor, but no descriptor is shown for an evaluated SER prediction.",
     "locator": "PDF 2, Fig 1. 4, Tables 1–2",
     "title": "Towards LLM-Empowered Fine-Grained Speech Descriptors for Explainable Emotion Recognition",
     "year": 2025,
     "doi": "10.21437/Interspeech.2025-1112",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0325",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 38
     }
   },
   {
     "id": "M-0372",
-    "decision": "Include",
-    "gate": "Pass",
-    "total": 4.5,
-    "reasonCode": "IN",
-    "rationale": "A class heatmap and a gradient-based acoustic-feature ranking are reported. The mapping from the reported scores to the final hybrid output is under-specified.",
-    "locator": "PDF 11, Fig 2. 13, Fig 4. 15, Fig 7",
+    "decision": "Exclude",
+    "gate": "Not applied",
+    "total": null,
+    "reasonCode": "X7",
+    "rationale": "Feature attributions (Figs. 2 and 4) rank MFCC1–10, spectral centroid and amplitude, which are not inputs of the reported wav2vec 2.0–BiLSTM model (input: mean-pooled wav2vec 2.0 plus RMS energy and zero-crossing rate); the explained model cannot be identified.",
+    "locator": "PDF 8, Algorithm 2; 11, Fig 2; 13, Fig 4",
     "title": "An Interpretable Hybrid Deep Learning Framework for Speech Emotion Recognition Using Self-Supervised Representations and Bidirectional Sequence Modelling.",
     "year": 2026,
     "doi": "10.59543/jidmis.v3.443",
     "route": "Database and archive search",
-    "studyFamily": "M-0372",
+    "citationKey": "xaiserM0372",
+    "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 39
     }
@@ -676,9 +711,10 @@
     "year": 2026,
     "doi": "10.1016/j.specom.2026.103473",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0376",
     "studyFamily": "M-0376",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 40
     }
@@ -695,9 +731,10 @@
     "year": 2023,
     "doi": "10.1250/ast.44.157",
     "route": "Database and archive search",
+    "citationKey": "xaiserS06",
     "studyFamily": "M-0405",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 41
     }
@@ -714,9 +751,10 @@
     "year": 2024,
     "doi": "10.3390/app14041553",
     "route": "Database and archive search",
+    "citationKey": "xaiserS17",
     "studyFamily": "M-0408",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 42
     }
@@ -733,9 +771,10 @@
     "year": 2022,
     "doi": "10.21437/Interspeech.2022-10685",
     "route": "Database and archive search",
+    "citationKey": "xaiserS04",
     "studyFamily": "M-0443",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 43
     }
@@ -752,28 +791,30 @@
     "year": 2024,
     "doi": "10.1007/s10489-024-05536-5",
     "route": "Database and archive search",
+    "citationKey": "xaiserS18",
     "studyFamily": "FB-01",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 44
     }
   },
   {
     "id": "M-0451",
-    "decision": "Exclude",
-    "gate": "Not applied",
-    "total": null,
-    "reasonCode": "X2",
-    "rationale": "SHAP importance is asserted in prose; no coefficient, ranking, plot or instance is reported.",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 4.0,
+    "reasonCode": "IN",
+    "rationale": "SHAP results for the CNN-LSTM are reported in prose only (p. 17): MFCC 3, 5, 7 and 11 for high-arousal emotions, MFCC-5 contributing 28% of the variance in SHAP scores for anger, and MFCCs 1–3 for low-arousal emotions.",
     "locator": "PDF 17, SHAP paragraph in discussion",
     "title": "A deep learning framework for gender sensitive speech emotion recognition based on MFCC feature selection and SHAP analysis",
     "year": 2025,
     "doi": "10.1038/s41598-025-14016-w",
     "route": "Database and archive search",
-    "studyFamily": null,
+    "citationKey": "xaiserM0451",
+    "studyFamily": "M-0451",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 45
     }
@@ -790,9 +831,10 @@
     "year": 2022,
     "doi": "10.3390/app122412805",
     "route": "Database and archive search",
+    "citationKey": "xaiserS05",
     "studyFamily": "M-0467",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 46
     }
@@ -809,9 +851,10 @@
     "year": 2025,
     "doi": "10.3233/FAIA250823",
     "route": "Database and archive search",
+    "citationKey": "xaiserS36",
     "studyFamily": "M-0485",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 47
     }
@@ -828,9 +871,10 @@
     "year": 2024,
     "doi": "10.3233/FAIA240774",
     "route": "Database and archive search",
+    "citationKey": "xaiserS13",
     "studyFamily": "M-0492",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 48
     }
@@ -847,9 +891,10 @@
     "year": 2025,
     "doi": "10.21437/Interspeech.2025-1841",
     "route": "Database and archive search",
+    "citationKey": "xaiserS25",
     "studyFamily": "M-0501",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 49
     }
@@ -866,9 +911,10 @@
     "year": 2026,
     "doi": "10.1007/s10772-026-10290-9",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0513",
     "studyFamily": "M-0513",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 50
     }
@@ -885,9 +931,10 @@
     "year": 2026,
     "doi": "10.1007/s11036-026-02531-7",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0533",
     "studyFamily": "M-0533",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 51
     }
@@ -904,9 +951,10 @@
     "year": 2025,
     "doi": "10.1038/s41598-025-28686-z",
     "route": "Database and archive search",
+    "citationKey": "xaiserS27",
     "studyFamily": "M-0540",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 52
     }
@@ -923,9 +971,10 @@
     "year": 2025,
     "doi": "10.1145/3708359.3712105",
     "route": "Database and archive search",
+    "citationKey": "xaiserS31",
     "studyFamily": "M-0552",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 53
     }
@@ -942,9 +991,10 @@
     "year": 2026,
     "doi": "10.1080/10255842.2026.2667299",
     "route": "Database and archive search",
+    "citationKey": "xaiserS39",
     "studyFamily": "M-0555",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 54
     }
@@ -961,9 +1011,10 @@
     "year": 2021,
     "doi": "10.21437/Interspeech.2021-1718",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0566",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 55
     }
@@ -980,9 +1031,10 @@
     "year": 2026,
     "doi": "10.1371/journal.pone.0342953",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0567",
     "studyFamily": "M-0567",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 56
     }
@@ -999,9 +1051,10 @@
     "year": 2025,
     "doi": "10.1007/978-3-031-84457-7_23",
     "route": "Database and archive search",
+    "citationKey": "xaiserS37",
     "studyFamily": "M-0569",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 57
     }
@@ -1018,9 +1071,10 @@
     "year": 2023,
     "doi": "10.1016/j.ipm.2023.103501",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0571",
     "studyFamily": "M-0571",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 58
     }
@@ -1037,9 +1091,10 @@
     "year": 2026,
     "doi": "10.1007/s13534-026-00592-x",
     "route": "Database and archive search",
+    "citationKey": "xaiserS43",
     "studyFamily": "M-0592",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 59
     }
@@ -1056,9 +1111,10 @@
     "year": 2024,
     "doi": "10.2478/jaiscr-2024-0001",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0596",
     "studyFamily": "M-0596",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 60
     }
@@ -1075,9 +1131,10 @@
     "year": 2023,
     "doi": "10.1016/j.specom.2022.11.005",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0604",
     "studyFamily": "M-0604",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 61
     }
@@ -1094,9 +1151,10 @@
     "year": 2026,
     "doi": "10.1007/978-3-032-19675-0_18",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0611",
     "studyFamily": "M-0611",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 62
     }
@@ -1113,9 +1171,10 @@
     "year": 2025,
     "doi": "10.4114/intartif.vol28iss76pp85-123",
     "route": "Database and archive search",
+    "citationKey": "xaiserS24",
     "studyFamily": "M-0612",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 63
     }
@@ -1132,9 +1191,10 @@
     "year": 2025,
     "doi": "10.1038/s41598-025-95734-z",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0614",
     "studyFamily": "M-0614",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 64
     }
@@ -1151,9 +1211,10 @@
     "year": 2024,
     "doi": "10.18280/ts.410344",
     "route": "Database and archive search",
+    "citationKey": "xaiserS14",
     "studyFamily": "M-0759",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 65
     }
@@ -1170,9 +1231,10 @@
     "year": 2022,
     "doi": "10.1145/3491102.3501826",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0582",
     "studyFamily": "M-0582",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 66
     }
@@ -1189,9 +1251,10 @@
     "year": 2022,
     "doi": "10.1109/ijcnn55064.2022.9892315",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0106",
     "studyFamily": "M-0106",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 67
     }
@@ -1208,9 +1271,10 @@
     "year": 2025,
     "doi": "10.1111/exsy.13403",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0378",
     "studyFamily": "M-0378",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 68
     }
@@ -1227,9 +1291,10 @@
     "year": 2026,
     "doi": "10.1016/j.specom.2026.103409",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0545",
     "studyFamily": "M-0545",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 69
     }
@@ -1246,9 +1311,10 @@
     "year": 2025,
     "doi": "10.18653/v1/2025.ijcnlp-long.62",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0782",
     "studyFamily": "M-0782",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 70
     }
@@ -1265,9 +1331,10 @@
     "year": 2025,
     "doi": "10.18653/v1/2025.findings-emnlp.1018",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0783",
     "studyFamily": "M-0783",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 71
     }
@@ -1284,9 +1351,10 @@
     "year": 2026,
     "doi": "10.1109/taffc.2026.3709670",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0014",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 72
     }
@@ -1294,18 +1362,19 @@
   {
     "id": "M-0033",
     "decision": "Exclude",
-    "gate": "Not applied",
-    "total": null,
-    "reasonCode": "X4",
-    "rationale": "SHAP chart includes voice pitch/energy, but explanation is from facial–speech–text HCI fusion, not an independently explained speech/audio–transcript predictor. Text is not clearly speech-transcribed. Figure 5 caption also mislabels its content.",
-    "locator": "Fig.5 PDF p.7; §III–IV",
+    "gate": "Fail",
+    "total": 3.0,
+    "reasonCode": "Q",
+    "rationale": "QA total 3/7, below the threshold of 4. The SHAP chart (Fig. 5, whose caption refers to training time) ranks facial expression variation, speech pitch, speech energy and text sentiment for the facial–speech–text fusion model; pitch and energy are reported as separate bars. The datasets are not named and the text is not stated to be transcribed speech.",
+    "locator": "PDF 7, Fig 5; §III–IV",
     "title": "Explainable AI for Emotion-Aware Humancomputer Interaction Systems",
     "year": 2026,
     "doi": "10.1109/icicds70526.2026.11604693",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0033",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 73
     }
@@ -1322,28 +1391,30 @@
     "year": 2025,
     "doi": "10.1109/taffc.2025.3573180",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0060",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 74
     }
   },
   {
     "id": "M-0176",
-    "decision": "Exclude",
-    "gate": "Not applied",
-    "total": null,
-    "reasonCode": "X4",
-    "rationale": "LIME word highlights are reported, but only for a fusion model containing facial/video input; no distinct explanation of the audio–transcript ablation was found.",
-    "locator": "Fig.2, PDF p.3",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 4.0,
+    "reasonCode": "IN",
+    "rationale": "LIME highlights the words that drive the decision of an audio–visual–text model (Fig. 2); the highlighted evidence is transcript only, so the transcript part of the explanation is reported separately.",
+    "locator": "PDF 3, Fig 2; PDF 4, explanation visualisation module",
     "title": "Multimodal Attentive Learning for Real-time Explainable Emotion Recognition in Conversations",
     "year": 2022,
     "doi": "10.1109/iscas48785.2022.9938005",
     "route": "Database and archive search",
-    "studyFamily": null,
+    "citationKey": "xaiserM0176",
+    "studyFamily": "M-0176",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 75
     }
@@ -1353,16 +1424,17 @@
     "decision": "Exclude",
     "gate": "Not applied",
     "total": null,
-    "reasonCode": "X4",
-    "rationale": "Theatre-performance interpretation combines speech with video and gesture; qualifying speech or speech–transcript explanation is not established. Reporting also includes unrelated BRAIN-IP material.",
-    "locator": "§III pp.2–3; figures and results",
+    "reasonCode": "X2",
+    "rationale": "A modality attribution method for audio, video and text is described, but the figures show only the architecture, a fusion consistency index (Fig. 3) and convergence (Fig. 4); no attribution output is reported.",
+    "locator": "PDF 2–4, Figs 1–4",
     "title": "Contrastive Fusion Network for Interpreting Multimodal Emotional Cues within Interactive Theatre Performances",
     "year": 2025,
     "doi": "10.1109/iceei68459.2025.11330581",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0264",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 76
     }
@@ -1379,9 +1451,10 @@
     "year": 2026,
     "doi": "10.3103/s1060992x25602817",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0382",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 77
     }
@@ -1391,16 +1464,17 @@
     "decision": "Exclude",
     "gate": "Not applied",
     "total": null,
-    "reasonCode": "X4",
-    "rationale": "The article describes pitch/loudness as SHAP-important (Table 3), but its displayed force plot is explicitly computed using TreeExplainer on a separate XGBoost classifier rather than the claimed transformer fusion SER model. No traceable speech-specific SHAP output from that main model is established.",
-    "locator": "PDF p.20 Fig.7; pp.23–24 Table 3; §4.3",
+    "reasonCode": "X7",
+    "rationale": "The SHAP force plot (Fig. 7) is computed with TreeExplainer on a separate XGBoost classifier over eyebrow raise, eye widening, mouth opening, voice pitch and facial tension, and Table 3 names pitch and loudness, whereas the reported fusion model receives wav2vec 2.0, BERT and ResNet embeddings, so the explained model cannot be identified.",
+    "locator": "PDF 19–21, §3.12 and Fig 7; 23–24, Table 3",
     "title": "Interpretable multimodal emotion recognition using optimized transformer model with SHAP-based transparency",
     "year": 2025,
     "doi": "10.1007/s11227-025-07515-0",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0464",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 78
     }
@@ -1417,9 +1491,10 @@
     "year": 2025,
     "doi": "10.21437/interspeech.2025-114",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0487",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 79
     }
@@ -1429,16 +1504,17 @@
     "decision": "Exclude",
     "gate": "Not applied",
     "total": null,
-    "reasonCode": "X4",
-    "rationale": "EmoSync targets video-based fine-grained multimodal emotion recognition; the audio reasoning pathway is shown in the method but no independently evaluated speech SER explanation is reported.",
-    "locator": "Fig.1 PDF p.2; Table1 PDF p.4",
+    "reasonCode": "X2",
+    "rationale": "EmoSync describes separate audio, visual and text reasoning branches with chain-of-thought prompting, but Fig. 1 shows only the pipeline and prompt templates and Table 1 only recognition scores; no reasoning output is reported.",
+    "locator": "PDF 2, Fig 1; 4, Table 1",
     "title": "EmoSync: Multi-Stage Reasoning with Multimodal Large Language Models for Fine-Grained Emotion Recognition",
     "year": 2025,
     "doi": "10.1145/3746270.3760231",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0744",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 80
     }
@@ -1455,9 +1531,10 @@
     "year": 2026,
     "doi": "10.1007/978-3-032-14044-9_19",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0488",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 81
     }
@@ -1474,9 +1551,10 @@
     "year": 2022,
     "doi": "10.21437/SPSC.2022-5",
     "route": "Citation searching",
+    "citationKey": "xaiserM0801",
     "studyFamily": "M-0801",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 82
     }
@@ -1493,9 +1571,10 @@
     "year": 2023,
     "doi": "10.3390/app13020980",
     "route": "Citation searching",
+    "citationKey": "xaiserM0802",
     "studyFamily": "M-0802",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 83
     }
@@ -1512,9 +1591,10 @@
     "year": 2025,
     "doi": "10.3390/jintelligence13120159",
     "route": "Citation searching",
+    "citationKey": "xaiserM0803",
     "studyFamily": "M-0803",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 84
     }
@@ -1531,9 +1611,10 @@
     "year": 2025,
     "doi": "10.1038/s41598-025-30511-6",
     "route": "Citation searching",
+    "citationKey": "xaiserM0804",
     "studyFamily": "M-0804",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 85
     }
@@ -1550,9 +1631,10 @@
     "year": 2025,
     "doi": "10.70112/ajes-2025.14.2.4286",
     "route": "Citation searching",
+    "citationKey": "xaiserM0805",
     "studyFamily": "M-0805",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 86
     }
@@ -1569,9 +1651,10 @@
     "year": 2025,
     "doi": "10.38124/ijisrt/25may474",
     "route": "Citation searching",
+    "citationKey": "xaiserM0806",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 87
     }
@@ -1581,16 +1664,17 @@
     "decision": "Exclude",
     "gate": "Not applied",
     "total": null,
-    "reasonCode": "X4",
-    "rationale": "CERA reasons over video frames and text with a frozen multimodal LLM; audio is not used (p. 8: future work will extend CERA to audio), the MAFW text describes facial behaviour and the CH-SIMS transcripts are fused with the visual input. Results report accuracy, module ablations and confusion matrices; no explanation of a speech or transcript predictor is shown.",
+    "reasonCode": "X6",
+    "rationale": "CERA reasons over video frames and text with a frozen multimodal LLM; audio is not used (p. 8: future work will extend CERA to audio), and the CH-SIMS transcripts are fused with the visual input, so the system uses transcripts without the acoustic signal. Results report accuracy, module ablations and confusion matrices; no explanation of a speech predictor is shown.",
     "locator": "PDF 3, §3.1; 5, §4.1; 7–8, Figs 3–4 and §5",
     "title": "CERA: Conflict-Explicit Reflective Agent for Multimodal Emotion Reasoning",
-    "year": "2026",
+    "year": 2026,
     "doi": "10.1145/3805622.3810634",
     "route": "Database and archive search",
+    "citationKey": "xaiserM0745",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 88
     }
@@ -1604,33 +1688,95 @@
     "rationale": "Text, audio and image features are concatenated and fused by attention; the SHAP heatmap (Fig. 11, labelled 'Simulated SHAP Value Heatmap') and the feature-importance plot (Fig. 8) cover ten unnamed features of the fused model, and no speech-specific explanation is reported. The datasets are not named.",
     "locator": "PDF 2–3, Fig 1 and Algorithm 1; 4–5, Figs 8 and 11",
     "title": "Multimodal Emotion Recognition with Explainable AI for Cognitive Human-Computer Interaction in Smart Environments",
-    "year": "2025",
+    "year": 2025,
     "doi": "10.1109/ICSCSA66339.2025.11170860",
     "route": "Citation searching",
+    "citationKey": "xaiserM0809",
     "studyFamily": null,
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 89
     }
   },
   {
     "id": "M-0027",
-    "decision": "Exclude",
-    "gate": "Fail",
-    "total": 3.5,
-    "reasonCode": "Q",
-    "rationale": "QA total 3.5/7, below the threshold of 4. Separate text, audio and video models; one local ranking of the top ten features for a HAPPY prediction (Fig. 3) labels coefficient-time positions (e.g., C14@0.3s), but neither the explained audio model nor the attribution method is identified, the output is not discussed, and the train/test partition is not reported.",
-    "locator": "PDF 3, §III dataset; 4, Figs 3–4 and §IV-D; 5, Table I",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 4.0,
+    "reasonCode": "IN",
+    "rationale": "The audio model's local ranking of the ten most influential features for a HAPPY prediction labels MFCC coefficient-time positions on the waveform (Fig. 3, e.g. C14@0.3s); the attribution method is not identified in the figure (SHAP and Grad-CAM are named for the system), and no train/test partition is reported.",
+    "locator": "PDF 3, §III dataset; 4, Fig 3 and §IV-D",
     "title": "Multimodal Emotion Recognition using Explainable AI for Text, Multilingual Audio, and Live Video",
-    "year": "2026",
+    "year": 2026,
     "doi": "10.1109/ICETEMS66917.2026.11469246",
     "route": "Database and archive search",
-    "studyFamily": null,
+    "citationKey": "xaiserM0027",
+    "studyFamily": "M-0027",
     "source": {
-      "file": "Final synthesis workbook",
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
       "sheet": "Eligibility",
       "row": 90
+    }
+  },
+  {
+    "id": "M-0812",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 5.5,
+    "reasonCode": "IN",
+    "rationale": "SHAP (Fig. 24), LIME (Fig. 25) and Grad-CAM (Fig. 26) explain a CNN–BiLSTM–attention model over 187 utterance-level features; Fig. 24a and the LIME panels name the features (e.g., MFCC_4, Mel_31, Chroma_0), and Grad-CAM runs along the feature index, not time.",
+    "locator": "PDF 29–31, Figs 24–26; Sec. 4.8; PDF 10, Sec. 3.2.3",
+    "title": "ExHCLA-SER: An Explainable Hybrid CNN–LSTM–Attention Network for Speech-Driven Emotion Recognition in Mental Health Assessment",
+    "year": 2026,
+    "doi": "10.1007/s44196-026-01554-y",
+    "route": "Citation searching",
+    "citationKey": "xaiserM0812",
+    "studyFamily": "M-0812",
+    "source": {
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
+      "sheet": "Eligibility",
+      "row": 91
+    }
+  },
+  {
+    "id": "M-0813",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 4.0,
+    "reasonCode": "IN",
+    "rationale": "LIME weights on the transcript words of a text–audio–video model are shown separately for each example (Fig. 2, column T); the transcript part of the explanation is reported separately, and the audio is not explained.",
+    "locator": "PDF 7, Fig 2; Sec. IV-D",
+    "title": "AMuSE: Adaptive Multimodal Analysis for Speaker Emotion Recognition in Group Conversations",
+    "year": 2023,
+    "doi": "10.1109/BigMM59094.2023.00013",
+    "route": "Citation searching",
+    "citationKey": "xaiserM0813",
+    "studyFamily": "M-0813",
+    "source": {
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
+      "sheet": "Eligibility",
+      "row": 92
+    }
+  },
+  {
+    "id": "M-0814",
+    "decision": "Include",
+    "gate": "Pass",
+    "total": 5.0,
+    "reasonCode": "IN",
+    "rationale": "A SHAP bar plot for the speech modality of a face–speech–physiology fusion model ranks named acoustic features (MFCC_1–10, energy, pitch, spectral centroid; Fig. 9), so the speech part of the explanation is reported separately; removing the top SHAP features lowered accuracy more than random removal.",
+    "locator": "PDF 16, Fig 9; PDF 17, faithfulness evaluation; Table 4",
+    "title": "Emotion-aware human-computer interaction using multimodal deep learning and explainable artificial intelligence",
+    "year": 2026,
+    "doi": "10.14744/sigma.2026.2126",
+    "route": "Citation searching",
+    "citationKey": "xaiserM0814",
+    "studyFamily": "M-0814",
+    "source": {
+      "file": "Final_Included_Excluded_Studies_XAI_SER_Final.xlsx",
+      "sheet": "Eligibility",
+      "row": 93
     }
   }
 ]

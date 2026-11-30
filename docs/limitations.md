@@ -1,9 +1,11 @@
-# Reproducibility boundaries — 7 November 2026
+# Reproducibility boundaries — 30 November 2026
 
-The combined screening register contains 1,211 records: 597 from the bibliographic databases and subject archives plus 614 from OpenAlex citation searching. For 453 OpenAlex records, titles were not retained in the export, and no abstracts are present. Historical screening decisions therefore cannot all be validated from archived title/abstract evidence. The 1,450 citation links and stepwise reductions can be reconciled to 614 screened records in the provided source archive.
+The 636 citation-screened records include 453 without archived titles, and the citation archive contains no abstracts. Their historical screening decisions are retained, but cannot all be re-screened from the archived metadata. The new ZIP contains recorded workbook rows, query metadata and decisions, not newly fetched raw OpenAlex API responses.
 
-The final eligibility/QA register contains 92 reports sought, 6 not retrieved and 86 assessed in full text; 62 passing reports represent 61 studies. Q1–Q7 criteria document reporting quality. No XAI faithfulness conclusion follows simply from a QA pass.
+Screening and initial full-text decisions were made by one reviewer. Independent full-text re-assessment covered 29 selected reports. Paired taxonomy coding covers 66 of 67 included studies; M-0814 is outside that denominator. Rare evaluation categories make κ and its bootstrap interval unstable. A zero-width bootstrap interval under perfect agreement is not a precise estimate of population reliability.
 
-PDF Figure 1 is displayed as submitted in the latest manuscript even though its decorative labels may need visual correction before final journal submission. No silently redesigned replacement figure has been substituted.
+QA measures reporting quality. A passing total does not establish explanation faithfulness. The final synthesis reports 10 studies with a test of the explanation, including seven with decision-fidelity tests and four with human evaluation; these groups overlap.
 
-For copyright reasons, website JSON/CSV excludes entire third-party abstracts and third-party full-text papers. Please review the rights to original workbooks in `data/inputs` before uploading them to a public repository.
+Corpus language and elicitation are contextual mappings from the supplied plotting code. They do not establish which subset of a multilingual corpus an experiment used. The clarified coding rules were not re-tested on an independent sample.
+
+The corrected 67-study source packages are authoritative for this release. Original workbooks and manuscript are preserved outside the website update; public exports omit third-party abstracts and independent-reviewer free-text notes. Previously tracked data/inputs files remain historical inputs and are not the current build source.

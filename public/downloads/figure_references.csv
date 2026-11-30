@@ -1,0 +1,69 @@
+﻿referenceNumber,id,title,doi,citationKey,reportRole
+5,M-0569,Exploring Foundation Model Fusion Effectiveness and Explainability for Stylistic Analysis of Emotional Podcast Data,10.1007/978-3-031-84457-7_23,xaiserS37,Include
+13,M-0038,Iterative Feature Boosting for Explainable Speech Emotion Recognition,10.1109/ICMLA58977.2023.00081,xaiserS09,Companion
+13,M-0444,Unveiling hidden factors: explainable AI for feature boosting in speech emotion recognition,10.1007/s10489-024-05536-5,xaiserS18,Include
+14,M-0592,Explainability guided feature selection for speech emotion recognition using SHAP and permutation importance,10.1007/s13534-026-00592-x,xaiserS43,Include
+15,M-0408,Speech Emotion Recognition Using Deep Learning Transfer Models and Explainable Techniques,10.3390/app14041553,xaiserS17,Include
+16,M-0501,Explainable Speech Emotion Recognition Through Attentive Pooling: Insights from Attention-Based Temporal Localization,10.21437/Interspeech.2025-1841,xaiserS25,Include
+17,M-0086,Behind the Scenes: Mechanistic Interpretability of Lora-Adapted Whisper for Speech Emotion Recognition,10.1109/icassp55912.2026.11464049,xaiserS34,Include
+18,M-0106,Interpretability for Multimodal Emotion Recognition using Concept Activation Vectors,10.1109/ijcnn55064.2022.9892315,xaiserM0106,Include
+19,M-0009,Reasoning beyond Majority Vote: An Explainable Speechlm Framework for Speech Emotion Recognition,10.1109/icassp55912.2026.11464563,xaiserS42,Include
+20,M-0782,Beyond Classification: Towards Speech Emotion Reasoning with Multitask AudioLLMs,10.18653/v1/2025.ijcnlp-long.62,xaiserM0782,Include
+31,M-0801,Zero-shot cross-lingual speech emotion recognition: a study of loss functions and feature importance,10.21437/SPSC.2022-5,xaiserM0801,Include
+32,M-0802,Analysis of Deep Learning-Based Decision-Making in an Emotional Spontaneous Speech Task,10.3390/app13020980,xaiserM0802,Include
+33,M-0803,Bridging Text and Speech for Emotion Understanding: An Explainable Multimodal Transformer Fusion Framework with Unified Audio–Text Attribution,10.3390/jintelligence13120159,xaiserM0803,Include
+34,M-0804,Assessing random forest performance in low resource speech emotion recognition,10.1038/s41598-025-30511-6,xaiserM0804,Include
+35,M-0805,Interpretable Speech Emotion Recognition: A Comparative Study of BiLSTM Temporal Attention and Transformer-Based Multi-Head Self-Attention,10.70112/ajes-2025.14.2.4286,xaiserM0805,Include
+36,M-0812,ExHCLA-SER: An Explainable Hybrid CNN–LSTM–Attention Network for Speech-Driven Emotion Recognition in Mental Health Assessment,10.1007/s44196-026-01554-y,xaiserM0812,Include
+37,M-0813,AMuSE: Adaptive Multimodal Analysis for Speaker Emotion Recognition in Group Conversations,10.1109/BigMM59094.2023.00013,xaiserM0813,Include
+38,M-0814,Emotion-aware human-computer interaction using multimodal deep learning and explainable artificial intelligence,10.14744/sigma.2026.2126,xaiserM0814,Include
+40,M-0783,EMO-RL: Emotion-Rule-Based Reinforcement Learning Enhanced Audio-Language Model for Generalized Speech Emotion Recognition,10.18653/v1/2025.findings-emnlp.1018,xaiserM0783,Include
+44,M-0002,Speech Emotion Recognition with Explainable AI: Enhancing Transparency in Emotion Recognition Systems,10.1109/OTCON65728.2025.11071221,xaiserS32,Include
+45,M-0027,"Multimodal Emotion Recognition using Explainable AI for Text, Multilingual Audio, and Live Video",10.1109/ICETEMS66917.2026.11469246,xaiserM0027,Include
+46,M-0046,Feature Importance and Model Performance in Deep Learning for Speech Emotion Recognition,10.1109/ICACC63692.2024.10845528,xaiserM0046,Include
+47,M-0176,Multimodal Attentive Learning for Real-time Explainable Emotion Recognition in Conversations,10.1109/iscas48785.2022.9938005,xaiserM0176,Include
+48,M-0451,A deep learning framework for gender sensitive speech emotion recognition based on MFCC feature selection and SHAP analysis,10.1038/s41598-025-14016-w,xaiserM0451,Include
+49,M-0555,A deformable convolution and attention-driven multiscale transformer framework for robust and explainable speech emotion recognition,10.1080/10255842.2026.2667299,xaiserS39,Include
+50,M-0612,Explainable Artificial Intelligence Techniques for Speech Emotion Recognition: A Focus on XAI Models,10.4114/intartif.vol28iss76pp85-123,xaiserS24,Include
+52,M-0007,Innovative Feature Fusion and XAI Framework for Robust Tamil Speech Emotion Recognition,10.1109/ICIRCA69024.2026.11570588,xaiserM0007,Include
+53,M-0405,Acoustic feature analysis and optimization for Bangla speech emotion recognition,10.1250/ast.44.157,xaiserS06,Include
+54,M-0614,Speech emotion recognition with light weight deep neural ensemble model using hand crafted features,10.1038/s41598-025-95734-z,xaiserM0614,Include
+55,M-0016,Filters Know How You Feel: Explaining Intermediate Speech Emotion Classification Representations,,xaiserS01,Include
+56,M-0018,Persian Speech Emotion Recognition Using Multi-Scale SincNet and cGAN-based Ensemble Learning,10.1109/IICAI70155.2026.11620846,xaiserM0018,Include
+57,M-0545,Joint acoustic-semantic alignment network for advanced speech emotion recognition,10.1016/j.specom.2026.103409,xaiserM0545,Include
+58,M-0001,Enhancing Speech Emotion Recognition with Explainable AI and Feature Importance Analysis,10.1109/NCIM65934.2025.11160160,xaiserS23,Include
+59,M-0017,Interpretable Feature Optimization for Sadness Recognition in Speech Emotion Analysis,10.1109/IS61756.2024.10705229,xaiserS15,Include
+60,M-0311,Speech emotion recognition using overlapping sliding window and Shapley additive explainable deep neural network,10.1080/24751839.2023.2187278,xaiserS10,Include
+61,M-0065,Enhancing Speech Emotion Recognition through Domain-Aware Data Augmentation and Model Explainability,10.1109/ISCIPT67144.2025.11265207,xaiserS22,Include
+62,M-0208,Improving Audio Explanations Using Audio Language Models,10.1109/LSP.2025.3532218,xaiserS28,Include
+63,M-0019,Exploring the Use of Large Language Models and Interpretable Features for Explainable Speech Emotion Recognition,10.1109/JSTSP.2026.3652299,xaiserS41,Include
+64,M-0075,Acoustic Characterization of Huntington's Disease Emotional Expression: An Explainable AI Approach,10.1109/ACIIW63320.2024.00052,xaiserS11,Include
+65,M-0076,Informative Speech Features based on Emotion Classes and Gender in Explainable Speech Emotion Recognition,10.1109/ACIIW59127.2023.10388158,xaiserS08,Include
+66,M-0582,Towards Relatable Explainable AI with the Perceptual Process,10.1145/3491102.3501826,xaiserM0582,Include
+67,M-0513,A systematic evaluation of acoustic representation and feature fusion strategies for Arabic speech emotion recognition,10.1007/s10772-026-10290-9,xaiserM0513,Include
+68,M-0533,Intelligent Explainable Dual Path Feature Extraction and Pyramid Squeeze Attention Convolution Network for Speech Emotion Recognition,10.1007/s11036-026-02531-7,xaiserM0533,Include
+69,M-0029,Can We Trust AI With Our Ears? A Cross-Domain Comparative Analysis of Explainability in Audio Intelligence,10.1109/ACCESS.2025.3622161,xaiserS20,Include
+72,M-0443,Interpretabilty of Speech Emotion Recognition modelled using Self-Supervised Speech and Text Pre-Trained Embeddings,10.21437/Interspeech.2022-10685,xaiserS04,Include
+74,M-0037,The Shape of Emotion in Speech: A Topological Data Analysis of Speech Emotion Recognition,10.1109/ACCESS.2026.3681238,xaiserM0037,Include
+75,M-0031,Multi-Lingual Speech Emotion Recognition: Investigating Similarities between English and German Languages,10.1109/ACCAI61061.2024.10601715,xaiserS16,Include
+76,M-0073,Enhancing Speech Emotion Recognition in Urdu Using Bi-GRU Networks: An In-Depth Analysis of Acoustic Features and Model Interpretability,10.1109/ICIT58233.2024.10540745,xaiserM0073,Include
+77,M-0378,Evaluating significant features in context-aware multimodal emotion recognition with XAI methods,10.1111/exsy.13403,xaiserM0378,Include
+86,M-0284,Chain-of-Thought Distillation with Fine-Grained Acoustic Cues for Speech Emotion Recognition,10.21437/Interspeech.2025-1979,xaiserM0284,Include
+87,M-0068,An Interpretable Collaborative Acoustic Parameter Modeling Network for Speech Emotion Recognition,10.1109/TCSS.2026.3692891,xaiserM0068,Include
+88,M-0467,MSFL: Explainable Multitask-Based Shared Feature Learning for Multilingual Speech Emotion Recognition,10.3390/app122412805,xaiserS05,Include
+89,M-0571,A deep interpretable representation learning method for speech emotion recognition,10.1016/j.ipm.2023.103501,xaiserM0571,Include
+90,M-0552,Robust Relatable Explanations of Machine Learning with Disentangled Cue-specific Saliency,10.1145/3708359.3712105,xaiserS31,Include
+91,M-0005,Explainable Transformer-Based Speech Emotion Recognition Using Benchmark Datasets,10.1109/AICCONF69182.2026.11600714,xaiserM0005,Include
+92,M-0485,Explainable Multimodal Hybrid Vision Transformers for Emotional Speech Recognition,10.3233/FAIA250823,xaiserS36,Include
+93,M-0567,FedEmoNet: Privacy-preserving federated learning with TCN-Transformer fusion for cross-corpus speech emotion recognition,10.1371/journal.pone.0342953,xaiserM0567,Include
+94,M-0376,Exploring the acoustic-prosodic characteristics of emotional prosody in Mandarin disyllabic speech materials with machine-learning tools,10.1016/j.specom.2026.103473,xaiserM0376,Include
+95,M-0492,Benchmarking Adversarial Robustness in Speech Emotion Recognition: Insights into Low-Resource Romanian and German Languages,10.3233/FAIA240774,xaiserS13,Include
+96,M-0596,Interpreting Convolutional Layers in DNN Model Based on Time-Frequency Representation of Emotional Speech,10.2478/jaiscr-2024-0001,xaiserM0596,Include
+97,M-0604,Modulation spectral features for speech emotion recognition using deep neural networks,10.1016/j.specom.2022.11.005,xaiserM0604,Include
+98,M-0759,"Effect of Data Augmentation, Cross-Validation Methods in Robustness of Explainable Speech Based Emotion Recognition",10.18280/ts.410344,xaiserS14,Include
+99,M-0003,Exploring Local Interpretable Model-Agnostic Explanations for Speech Emotion Recognition with Distribution-Shift,10.1109/ICASSP49660.2025.10889825,xaiserS26,Include
+107,M-0057,Speech Emotion Recognition System for Human Interaction Applications,10.1109/ICICIS52592.2021.9694246,xaiserS02,Include
+108,M-0168,Acoustic Correlates of Affective Prosody Across Emotions and Stress Levels: A Phonetic Analysis With Interpretable AI-Assisted Modeling,10.1109/TASLPRO.2026.3693971,xaiserS40,Include
+109,M-0540,FedSER-XAI: PSO-optimized multi-stream cross-attention transformer with graph features for explainable federated speech emotion recognition,10.1038/s41598-025-28686-z,xaiserS27,Include
+111,M-0049,Language-Dependent and Language-Independent Acoustic Cues in Speech Emotion Recognition,10.1109/MetroInd4.0IoT69397.2026.11653136,xaiserM0049,Include
+122,M-0611,Interpretable Feature Selection for Speech Emotion Recognition in New Zealand English with Grid Search Optimization for Effective Hyperparameter Tuning,10.1007/978-3-032-19675-0_18,xaiserM0611,Include

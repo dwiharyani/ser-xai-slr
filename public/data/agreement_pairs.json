@@ -13,6 +13,19 @@
     "d3Match": false
   },
   {
+    "id": "M-0002",
+    "title": "Speech Emotion Recognition with Explainable AI: Enhancing Transparency in Emotion Recognition Systems",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Post-hoc analysis of a trained model",
+    "d1Match": true,
+    "d2First": "Unresolved",
+    "d2Second": "Unresolved",
+    "d2Match": true,
+    "d3First": "Indexed features (mapping limited)",
+    "d3Second": "Indexed features (mapping limited)",
+    "d3Match": true
+  },
+  {
     "id": "M-0003",
     "title": "Exploring Local Interpretable Model-Agnostic Explanations for Speech Emotion Recognition with Distribution-Shift",
     "d1First": "Post-hoc analysis of a trained model",
@@ -114,6 +127,19 @@
     "d2Match": true,
     "d3First": "Named concepts and cues",
     "d3Second": "Named concepts and cues",
+    "d3Match": true
+  },
+  {
+    "id": "M-0027",
+    "title": "Multimodal Emotion Recognition using Explainable AI for Text, Multilingual Audio, and Live Video",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Post-hoc analysis of a trained model",
+    "d1Match": true,
+    "d2First": "Localised",
+    "d2Second": "Localised",
+    "d2Match": true,
+    "d3First": "Acoustic features / descriptors",
+    "d3Second": "Acoustic features / descriptors",
     "d3Match": true
   },
   {
@@ -299,6 +325,19 @@
     "d3Match": true
   },
   {
+    "id": "M-0176",
+    "title": "Multimodal Attentive Learning for Real-time Explainable Emotion Recognition in Conversations",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Post-hoc analysis of a trained model",
+    "d1Match": true,
+    "d2First": "Localised",
+    "d2Second": "Localised",
+    "d2Match": true,
+    "d3First": "Learned frame- or word-level evidence",
+    "d3Second": "Learned frame- or word-level evidence",
+    "d3Match": true
+  },
+  {
     "id": "M-0208",
     "title": "Improving Audio Explanations Using Audio Language Models",
     "d1First": "Post-hoc analysis of a trained model",
@@ -334,19 +373,6 @@
     "d2Second": "Aggregated",
     "d2Match": true,
     "d3First": "Indexed features (mapping limited)",
-    "d3Second": "Acoustic features / descriptors",
-    "d3Match": false
-  },
-  {
-    "id": "M-0372",
-    "title": "An Interpretable Hybrid Deep Learning Framework for Speech Emotion Recognition Using Self-Supervised Representations and Bidirectional Sequence Modelling.",
-    "d1First": "Post-hoc analysis of a trained model",
-    "d1Second": "Post-hoc analysis of a trained model",
-    "d1Match": true,
-    "d2First": "Unresolved",
-    "d2Second": "Aggregated",
-    "d2Match": false,
-    "d3First": "Mixed representations across outputs",
     "d3Second": "Acoustic features / descriptors",
     "d3Match": false
   },
@@ -425,6 +451,19 @@
     "d2Second": "Aggregated",
     "d2Match": true,
     "d3First": "Boosted or transformed coordinates",
+    "d3Second": "Mixed representations across outputs",
+    "d3Match": false
+  },
+  {
+    "id": "M-0451",
+    "title": "A deep learning framework for gender sensitive speech emotion recognition based on MFCC feature selection and SHAP analysis",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Combined: built-in component and post-hoc method",
+    "d1Match": false,
+    "d2First": "Aggregated",
+    "d2Second": "Aggregated",
+    "d2Match": true,
+    "d3First": "Acoustic features / descriptors",
     "d3Second": "Mixed representations across outputs",
     "d3Match": false
   },
@@ -784,6 +823,32 @@
     "title": "Interpretable Speech Emotion Recognition: A Comparative Study of BiLSTM Temporal Attention and Transformer-Based Multi-Head Self-Attention",
     "d1First": "Inspection of a built-in model component",
     "d1Second": "Inspection of a built-in model component",
+    "d1Match": true,
+    "d2First": "Localised",
+    "d2Second": "Localised",
+    "d2Match": true,
+    "d3First": "Learned frame- or word-level evidence",
+    "d3Second": "Learned frame- or word-level evidence",
+    "d3Match": true
+  },
+  {
+    "id": "M-0812",
+    "title": "ExHCLA-SER: An Explainable Hybrid CNN–LSTM–Attention Network for Speech-Driven Emotion Recognition in Mental Health Assessment",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Post-hoc analysis of a trained model",
+    "d1Match": true,
+    "d2First": "Aggregated",
+    "d2Second": "Aggregated",
+    "d2Match": true,
+    "d3First": "Acoustic features / descriptors",
+    "d3Second": "Acoustic features / descriptors",
+    "d3Match": true
+  },
+  {
+    "id": "M-0813",
+    "title": "AMuSE: Adaptive Multimodal Analysis for Speaker Emotion Recognition in Group Conversations",
+    "d1First": "Post-hoc analysis of a trained model",
+    "d1Second": "Post-hoc analysis of a trained model",
     "d1Match": true,
     "d2First": "Localised",
     "d2Second": "Localised",

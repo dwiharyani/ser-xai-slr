@@ -1,13 +1,25 @@
-# Data dictionary — public release
+# Public data dictionary — 30 November 2026
 
-- `screening.json`: 1,211 objects (`id`, year, title if archived, DOI, source, title/abstract decision, report status and source). Database records use M-XXXX. OpenAlex records without associated full-text IDs use OA-W... . All records have unique IDs.
-- `qa.json`: 83 full-text reports assessed; `state` records inclusion, QA exclusion, eligibility exclusion and companion. Nine reports not retrieved are tracked in PRISMA counts but excluded from this QA register. `total` is present only where report is appraised following eligibility; Q1–Q7 scores come from final synthesis workbook.
-- `eligibility_source.json`: 83 full-text decisions with evidence locations and primary reason codes.
-- `studies.json`: 61 unique included studies; each has `d1`, `d2`, `d3`, `d4`, `delivery`, `speechInformation`, method names, reported model, dataset contexts and explanation-evaluation codes.
-- `synthesis_memberships.json`: ID lists behind each synthesis-category count.
-- `openalex_source.json`: 614 screened citation-search records; titles not archived in 453 and abstracts not present in this export.
-- `prisma_source.json`: recorded counts and provenance for the PRISMA flow.
-- `search_log.json`: recorded database search metadata.
-- `figures.json`: 11 exact manuscript-image crops (file names `fig01.png` ... `fig11.png`).
+| File | Unit and coverage |
+|---|---|
+| screening.json / screening.csv | 1,233 unique screened records, with title if recorded, DOI, route and separate screening/full-text dispositions. |
+| screening_source.json | 597 database/archive records. |
+| openalex_source.json / openalex_records.csv | 636 citation-screened records across both rounds; 453 lack archived titles. |
+| qa.json / qa.csv | 89 assessed reports; 71 have Q1–Q7 scores after eligibility. Six unavailable reports are represented in PRISMA, outside the assessed QA register. |
+| eligibility_source.json / eligibility.csv | 89 final eligibility decisions, primary reason codes and evidence locators. |
+| studies.json / taxonomy.csv | 67 distinct included studies. D1–D3 are single-label; D4 and named methods are multilabel. |
+| synthesis_memberships.json / .csv | Each reported category count and its contributing study IDs. |
+| agreement.json / coding_agreement.csv | 14 measures based on 66 paired studies, not the 67-study synthesis. |
+| agreement_pairs.json / coding_pairs.csv | Initial D1–D3 codes and match flags for the 66 paired studies. |
+| agreement_disagreements.json / coding_disagreements.csv | 56 category-level disagreements; private free-text reviewer comments omitted. |
+| prisma_source.json / .csv | Reported selection counts, derivations and source stage labels. The source label “Included reports” at N=67 means distinct studies and is labelled accordingly on the web. |
+| search_log.json / .csv | Database queries plus combined citation rounds. Source row 11 retains first-round values; the public citation entry uses current PRISMA and citation records. |
+| figures.json | All 11 source vector PDFs and PNG renderings, with source hashes. |
+| figure_references.csv | Supplied manuscript reference numbers, titles, DOIs and citation keys for the included and companion reports. |
+| provenance.json | Source file hashes, scope and reconciliation notes. |
 
-Null means unknown/not documented, not a negative result. A citation-search record title is explicitly marked unavailable rather than generated. Full abstracts and third-party PDF articles are not served as website content.
+`speechInformation` distinguishes Acoustic (55), Acoustic and lexical (10), and Lexical (2). These classify the explanation, not the system input: both lexical-only explanations still occur in eligible systems that use audio. `lexical` in summary counts is the union of both lexical-bearing groups (12).
+
+Null means unknown, absent or not applicable, never an inferred negative result. QA values are null for eligibility exclusions. D4, method, corpus and evaluation totals can exceed 67 because they are multilabel. Evaluation categories overlap; the union for “any explanation test” is 10 studies.
+
+Study IDs are stable audit keys, not manuscript citations. Figure 11 uses bracketed reference numbers resolved by figure_references.csv. OpenAlex records without a report-level ID use OA-W… IDs. No full abstracts or third-party full-text papers are redistributed.

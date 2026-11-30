@@ -1,6 +1,6 @@
 ﻿id,title,screeningDecision,finalDecision,source
 M-0001,Enhancing Speech Emotion Recognition with Explainable AI and Feature Importance Analysis,Full text sought,Include,Scopus; IEEE
-M-0002,Speech Emotion Recognition with Explainable AI: Enhancing Transparency in Emotion Recognition Systems,Full text sought,Exclude,Scopus; IEEE
+M-0002,Speech Emotion Recognition with Explainable AI: Enhancing Transparency in Emotion Recognition Systems,Full text sought,Include,Scopus; IEEE
 M-0003,Exploring Local Interpretable Model-Agnostic Explanations for Speech Emotion Recognition with Distribution-Shift,Full text sought,Include,Scopus; IEEE; WoS
 M-0004,An Empirical Study and Improvement for Speech Emotion Recognition,Excluded at title/abstract,,Scopus; IEEE; WoS
 M-0005,Explainable Transformer-Based Speech Emotion Recognition Using Benchmark Datasets,Full text sought,Include,Scopus; IEEE
@@ -21,7 +21,7 @@ M-0022,Feature Selection Based on Causal Analysis Algorithm for Speech Emotion R
 M-0024,Implementation of the MFCC-Streaming Bi-LSTM Based Speech Emotion Recognition Method,Excluded at title/abstract,,Scopus; IEEE
 M-0025,Temporal Graph Modeling for Speech Emotion Recognition Using LSTM-Aggregated Multigraph Networks,Excluded at title/abstract,,IEEE
 M-0026,Speech Emotion Recognition Method Using Depth Wavefield Extrapolation and Improved Wave Physics Model,Excluded at title/abstract,,IEEE
-M-0027,"Multimodal Emotion Recognition using Explainable AI for Text, Multilingual Audio, and Live Video",Full text sought,Exclude,Scopus; IEEE
+M-0027,"Multimodal Emotion Recognition using Explainable AI for Text, Multilingual Audio, and Live Video",Full text sought,Include,Scopus; IEEE
 M-0028,Steering Language Model to Stable Speech Emotion Recognition via Contextual Perception and Chain of Thought,Excluded at title/abstract,,Scopus; IEEE; WoS
 M-0029,Can We Trust AI With Our Ears? A Cross-Domain Comparative Analysis of Explainability in Audio Intelligence,Full text sought,Include,Scopus; IEEE; WoS
 M-0030,Improving Domain Generalization in Speech Emotion Recognition with Whisper,Excluded at title/abstract,,IEEE
@@ -154,7 +154,7 @@ M-0172,Audio Explanation Synthesis with Generative Foundation Models,Excluded at
 M-0173,Exploring Emotional Engagement with Responsible AI Constructs: A Video-Based Cognitive Experiment,Excluded at title/abstract,,IEEE
 M-0174,AMMHAS: An Adaptive Multimodal Framework for Mental Health Assessment with LLM-Based Interpretability,Excluded at title/abstract,,Scopus; IEEE
 M-0175,An Emotion-Aware Digital Twin Educational Metaverse Framework for Adaptive Learner Motivation and Affective Engagement Optimization,Excluded at title/abstract,,Scopus; IEEE
-M-0176,Multimodal Attentive Learning for Real-time Explainable Emotion Recognition in Conversations,Full text sought,Exclude,Scopus; IEEE
+M-0176,Multimodal Attentive Learning for Real-time Explainable Emotion Recognition in Conversations,Full text sought,Include,Scopus; IEEE
 M-0177,Emotion Recognition in Speech: Exploiting ResNet50 and Attention Mechanism,Excluded at title/abstract,,IEEE
 M-0178,Emotion Recognition for Human Computer Interaction using Attention-Transformer Assisted Selfish Herd Optimization tuned Bidirectional Long Short-Term Memory,Excluded at title/abstract,,Scopus; IEEE
 M-0180,"A Novel Emotion-Aware Method Based on the Fusion of Textual Description of Speech, Body Movements, and Facial Expressions",Excluded at title/abstract,,Scopus; IEEE; WoS
@@ -316,7 +316,7 @@ M-0368,Speech Emotion Recognition Using Magnitude and Phase Features,Excluded at
 M-0369,Privacy against Real-Time Speech Emotion Detection via Acoustic Adversarial Evasion of Machine Learning,Excluded at title/abstract,,Scopus; WoS; ACM
 M-0370,Machine Learning-Based Emotion Classification from Voice Signals Using MFCC Central Tendency Features,Excluded at title/abstract,,Scopus
 M-0371,Hearing Aids Reshape Neural Processing of Emotional Speech Without Improving Emotion Perception,Excluded at title/abstract,,Scopus; WoS
-M-0372,An Interpretable Hybrid Deep Learning Framework for Speech Emotion Recognition Using Self-Supervised Representations and Bidirectional Sequence Modelling.,Full text sought,Include,Scopus
+M-0372,An Interpretable Hybrid Deep Learning Framework for Speech Emotion Recognition Using Self-Supervised Representations and Bidirectional Sequence Modelling.,Full text sought,Exclude,Scopus
 M-0373,Multimodal Emotion Recognition for Children with Autism Spectrum Disorder in Social Interaction,Excluded at title/abstract,,Scopus
 M-0374,Advancing Spanish Speech Emotion Recognition: A Comprehensive Benchmark of Pre-Trained Models,Excluded at title/abstract,,Scopus; WoS
 M-0375,The Role of Multi- Modal Sentiment Analysis in Optimizing Leadership Communication,Excluded at title/abstract,,Scopus
@@ -391,7 +391,7 @@ M-0447,Perceptual Evaluation of Blended Sonification of Mechanical Robot Sounds 
 M-0448,InCvT: A Hybrid Inception–Convolutional Vision Transformer Architecture for Speech Emotion Recognition,Excluded at title/abstract,,Scopus
 M-0449,MFASA: New Hierarchical Transformer Model with Dynamic Gating and Contrastive Alignment for Multimodal Emotion Recognition,Excluded at title/abstract,,Scopus
 M-0450,Decision Tree Classifier-Based Speech Emotion Recognition and Comparing with Librosa Output,Excluded at title/abstract,,Scopus
-M-0451,A deep learning framework for gender sensitive speech emotion recognition based on MFCC feature selection and SHAP analysis,Full text sought,Exclude,Scopus; WoS
+M-0451,A deep learning framework for gender sensitive speech emotion recognition based on MFCC feature selection and SHAP analysis,Full text sought,Include,Scopus; WoS
 M-0452,Adaptive multi-task adversarial attacks on audio tasks,Excluded at title/abstract,,Scopus; WoS
 M-0453,Vector learning representation for generalized speech emotion recognition,Excluded at title/abstract,,Scopus; WoS
 M-0454,"Signals of Communicative Intent Enhance the Impact of Emotional Messages from Human Speakers, While Effects for Robots are Attenuated",Excluded at title/abstract,,Scopus; WoS
@@ -1210,3 +1210,25 @@ OA-W7223250457,Title not retained in the archived export,Excluded at title/abstr
 OA-W7223254054,Title not retained in the archived export,Excluded at title/abstract,,OpenAlex citation searching
 OA-W7224947573,Title not retained in the archived export,Excluded at title/abstract,,OpenAlex citation searching
 OA-W7225039414,Title not retained in the archived export,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4320002631,"Multimodal Emotion Recognition Based on Facial Expressions, Speech, and EEG",Excluded at title/abstract,,OpenAlex citation searching
+OA-W4402402350,Research on Teacher Classroom Teaching Speech Emotion Recognition Based on LSTM,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4396766903,Emotion Recognition in Speech Using MFCC and Energy Based Ratio Features,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4402594677,Speech and Facial Emotion Recognition using Convolutional Neural Network and Random Forest: A Multimodal Analysis,Excluded at title/abstract,,OpenAlex citation searching
+OA-W3153807302,Real-Time Video Emotion Recognition Based on Reinforcement Learning and Domain Knowledge,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4390410191,A novel conversational hierarchical attention network for speech emotion recognition in dyadic conversation,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4390273962,CCTG-NET: Contextualized Convolutional Transformer-GRU Network for speech emotion recognition,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4383273343,An efficient speech emotion recognition based on a dual-stream CNN-transformer fusion network,Excluded at title/abstract,,OpenAlex citation searching
+OA-W7214716146,Towards Softbots 5.0: The Emergence of Symbiotic Industrial Digital Assistants,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4401000632,A survey of dialogic emotion analysis,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4413306781,Multimodal Emotion Detection and Analysis from Conversational Data,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4387967914,Multi-label Emotion Analysis in Conversation via Multimodal Knowledge Distillation,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4409349992,Speech emotion recognition in conversations using AI: a systematic review and meta-analysis,Excluded at title/abstract,,OpenAlex citation searching
+OA-W4404590962,Utilizing Speaker Models and Topic Markers for Emotion Recognition in Dialogues,Excluded at title/abstract,,OpenAlex citation searching
+M-0813,AMuSE: Adaptive Multimodal Analysis for Speaker Emotion Recognition in Group Conversations,Full text sought,Include,OpenAlex citation searching
+OA-W4415708829,Multimodal Conversational Emotion Analysis with Robustness to Incomplete Modality Details,Excluded at title/abstract,,OpenAlex citation searching
+M-0814,Emotion-aware human-computer interaction using multimodal deep learning and explainable artificial intelligence,Full text sought,Include,OpenAlex citation searching
+OA-W4416134897,Modality-uncertainty-aware knowledge distillation framework for multimodal sentiment analysis,Excluded at title/abstract,,OpenAlex citation searching
+OA-W7143361603,Whispered speech emotion recognition with gender detection using hybridopti-gendernet,Excluded at title/abstract,,OpenAlex citation searching
+OA-W7154562596,Deep cross-modal affective memory networks with adaptive multi-source heterogeneous transfer learning in SER,Excluded at title/abstract,,OpenAlex citation searching
+M-0812,ExHCLA-SER: An Explainable Hybrid CNN–LSTM–Attention Network for Speech-Driven Emotion Recognition in Mental Health Assessment,Full text sought,Include,OpenAlex citation searching
+OA-W7117358538,Gender Recognition Method from Speech Data and Analysis of the Developed Method in Emotional Categories,Excluded at title/abstract,,OpenAlex citation searching

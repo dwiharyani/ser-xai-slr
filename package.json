@@ -1,6 +1,6 @@
 {
   "name": "xai-ser-review",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,7 +11,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "validate": "python3 scripts/validate.py",
-    "reproduce": "python scripts/rebuild_latest.py && python scripts/validate.py"
+    "reproduce": "python3 scripts/rebuild_latest.py"
   },
   "dependencies": {
     "react": "^19.2.0",

@@ -1,11 +1,7 @@
-# Figure provenance
+# Figure provenance — 30 November 2026
 
-Figures 1 and 4–11 in `public/figures/paper/` are PNG crops of the prior 29-page manuscript snapshot `XAI_for_SER__A_Systematic_Review_and_Taxonomy-6.pdf`. Existing figures were preserved. These older images should be read as manuscript snapshots; current study-level values are in the versioned website data.
+All 11 vector PDFs in public/figures/paper are copied directly from the corrected XAI_SER_Manuscript_Source_67_Studies.zip. The corresponding PNGs are 250 dpi renderings. No figure has been removed. Figure 2 reports the two search rounds and 67 studies in 68 reports; Figure 3 uses the same 67-study denominator. Figure 11 retains the supplied numeric citations, resolved in figure_references.csv using the supplied refnum.json.
 
-**Figure 2** was replaced on 17 November 2026 using the author-supplied `fig_prisma.pdf`. Both `fig02.pdf` (vector) and `fig02.png` (raster) are provided. The revised flow reports 86 full-text assessments, 66 QA appraisals, 62 passing reports and 61 distinct included studies.
+The separately supplied plotting code reproduces the figure content from the final workbook. Figure hashes are in public/data/figures.json. The Overview displays Figure 3 and Methodology displays Figure 2. All 11 are downloadable together from Reproducibility without adding a separate gallery or navigation tab.
 
-**Figure 3** was replaced on 17 November 2026 using the author-supplied `fig_taxonomy(1).pdf`. Both `fig03.pdf` (unaltered vector PDF) and `fig03.png` (300 dpi raster) are provided. Its taxonomy counts refer to the 61 unique studies.
-
-The dedicated Results and Coding agreement navigation pages were removed at the author's request. All 11 figures remain available in **Reproducibility → Research figures**, and the revised taxonomy graphic is also visible on the Overview page. Study-level interactive taxonomy remains on the Taxonomy page. Coding agreement datasets remain available as supplementary downloads, with no dedicated navigation page.
-
-The visual palette is forest green, sage, muted brown, and cream, consistent with the manuscript.
+The source PDFs retain the author-supplied forest green, sage, muted brown and cream design. The manuscript PDF is not published through this website.

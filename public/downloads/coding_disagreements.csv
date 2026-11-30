@@ -9,7 +9,6 @@ M-0582,D1,Combined: built-in component and post-hoc method,Explanation generated
 M-0804,D1,Post-hoc analysis of a trained model,Combined: built-in component and post-hoc method
 M-0017,D2,Unresolved,Aggregated
 M-0031,D2,Unresolved,Aggregated
-M-0372,D2,Unresolved,Aggregated
 M-0533,D2,Unresolved,Aggregated
 M-0555,D2,Unresolved,Aggregated
 M-0612,D2,Unresolved,Aggregated
@@ -25,7 +24,6 @@ M-0068,D3,Learned representations / model states,Acoustic features / descriptors
 M-0073,D3,Acoustic features / descriptors,Indexed features (mapping limited)
 M-0208,D3,Mixed representations across outputs,Learned representations / model states
 M-0311,D3,Indexed features (mapping limited),Acoustic features / descriptors
-M-0372,D3,Mixed representations across outputs,Acoustic features / descriptors
 M-0444,D3,Boosted or transformed coordinates,Mixed representations across outputs
 M-0485,D3,Time–frequency regions / spectral bands,Mixed representations across outputs
 M-0540,D3,Mixed representations across outputs,Acoustic features / descriptors
@@ -54,3 +52,6 @@ M-0016,Evaluation Fidelity,Yes,No
 M-0106,Evaluation Robustness,Yes,No
 M-0555,Evaluation Robustness,No,Yes
 M-0019,Evaluation Automated scoring,No,Yes
+M-0451,D1,Post-hoc analysis of a trained model,Combined: built-in component and post-hoc method
+M-0451,D3,Acoustic features / descriptors,Mixed representations across outputs
+M-0451,D4 Model-internal,No,Yes

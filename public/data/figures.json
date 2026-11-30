@@ -2,67 +2,89 @@
   {
     "id": "fig01",
     "title": "Conceptual overview",
-    "note": "Figure crop from the earlier manuscript snapshot, page 3; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 3
+    "source": "fig_concept.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "1a188f2bee8ff6a8a1893d6d6c5699aa0b34a6bef195ca12d62717d3bdb4f627"
   },
   {
     "id": "fig02",
     "title": "PRISMA selection flow",
-    "note": "Updated PRISMA study-selection diagram supplied on 17 November 2026; reflects 86 full-text assessed, 66 quality appraisals, 62 included reports and 61 unique studies.",
-    "page": null
+    "source": "fig_prisma.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "088170fd060b87f6dce17dc3c81b190ab477b376a63a2445eb6716ee65d4d039"
   },
   {
     "id": "fig03",
     "title": "Four-dimensional taxonomy",
-    "note": "Updated taxonomy diagram supplied on 17 November 2026; four primary dimensions D1–D4 and supplementary attributes, with counts for the 61 included studies.",
-    "page": null
+    "source": "fig_taxonomy.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "8119cdfca0e199aca28c594a6c6674bbb33dc43c9101166c8370606b48cf62c0"
   },
   {
     "id": "fig04",
     "title": "Publication profile",
-    "note": "Figure crop from the earlier manuscript snapshot, page 10; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 10
+    "source": "fig_years.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "1d1f8af613b3a8ef594a514afe1247366c8fff839091acb3be869bed15eca4c0"
   },
   {
     "id": "fig05",
-    "title": "Explanation–model relationship",
-    "note": "Figure crop from the earlier manuscript snapshot, page 10; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 10
+    "title": "Explanation\u2013model relationship",
+    "source": "fig_rq1.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "0568dff0c88b1e508a1bc80dac90e28e195dd950f97291829fa334a7b6a2394d"
   },
   {
     "id": "fig06",
     "title": "Explained target and temporal resolution",
-    "note": "Figure crop from the earlier manuscript snapshot, page 11; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 11
+    "source": "fig_rq2.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "a7112350e953ae0e8b781f4411b65669cbca05513d355f00cb8a21a056c0f096"
   },
   {
     "id": "fig07",
     "title": "Explanation methods",
-    "note": "Figure crop from the earlier manuscript snapshot, page 11; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 11
+    "source": "fig_methods.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "14a73fa3b30f356ec8aad582c89fde2406f3130fe9b72e1f3da3d9236bfb0b4d"
   },
   {
     "id": "fig08",
     "title": "Method families by explained target",
-    "note": "Figure crop from the earlier manuscript snapshot, page 13; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 13
+    "source": "fig_rq3_heatmap.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "b3ea8a5f47583347969f90e33a94ecda3c8d20a9b1eff25006565e7cafa5f586"
   },
   {
     "id": "fig09",
     "title": "Explanation evaluation",
-    "note": "Figure crop from the earlier manuscript snapshot, page 13; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 13
+    "source": "fig_rq4_eval.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "b3e481f03ceca2ef2664f92a79b23aa3704319d48daac783fff0e69f6c0680a1"
   },
   {
     "id": "fig10",
     "title": "Corpus, language and model contexts",
-    "note": "Figure crop from the earlier manuscript snapshot, page 15; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 15
+    "source": "fig_rq4_data.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "93dd66997b36187e7be150aeb10c3fa03fa257aa4d114bb1b8919f1689dab74b"
   },
   {
     "id": "fig11",
     "title": "Evidence gaps and research agenda",
-    "note": "Figure crop from the earlier manuscript snapshot, page 20; the updated supplementary counts are shown in the interactive tables and charts.",
-    "page": 20
+    "source": "fig_agenda.pdf",
+    "note": "Author-supplied vector PDF from XAI_SER_Manuscript_Source_67_Studies.zip; 250 dpi PNG rendering.",
+    "denominator": 67,
+    "sha256": "675b29afb56f8b9956dc2ff102907c52406a6ee1c7c5677db64e78d8f3b101ca"
   }
 ]

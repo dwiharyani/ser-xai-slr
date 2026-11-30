@@ -121,8 +121,8 @@
   {
     "stage": "Explanation described, no eligible output",
     "sourceStage": "Explanation described, no eligible output",
-    "count": 4,
-    "basis": "M-0010, M-0325, M-0451, M-0488",
+    "count": 5,
+    "basis": "M-0010, M-0264, M-0325, M-0488, M-0744",
     "interpretation": "Primary code X2"
   },
   {
@@ -135,8 +135,8 @@
   {
     "stage": "Speech or transcript evidence not separable from visual or physiological fusion",
     "sourceStage": "Speech or transcript evidence not separable from visual or physiological fusion",
-    "count": 9,
-    "basis": "M-0014, M-0033, M-0176, M-0264, M-0382, M-0464, M-0487, M-0744, M-0745",
+    "count": 3,
+    "basis": "M-0014, M-0382, M-0487",
     "interpretation": "Primary code X4"
   },
   {
@@ -149,113 +149,120 @@
   {
     "stage": "Text not derived from spoken speech",
     "sourceStage": "Text not derived from spoken speech",
-    "count": 1,
-    "basis": "M-0060",
-    "interpretation": "Primary code X6"
+    "count": 2,
+    "basis": "M-0060, M-0745",
+    "interpretation": "Primary code X6 (written text, synthesised speech, or transcript without the acoustic signal)"
+  },
+  {
+    "stage": "Explained model cannot be identified",
+    "sourceStage": "Explained model cannot be identified",
+    "count": 2,
+    "basis": "M-0372, M-0464",
+    "interpretation": "Primary code X7"
   },
   {
     "stage": "Full-text exclusions",
     "sourceStage": "Full-text exclusions",
-    "count": 19,
-    "basis": "Sum of six reason groups",
+    "count": 17,
+    "basis": "Sum of seven reason groups",
     "interpretation": "Eligibility not met"
   },
   {
     "stage": "Eligible reports scored with QA",
     "sourceStage": "Eligible reports scored with QA",
-    "count": 60,
+    "count": 62,
     "basis": "QA register",
     "interpretation": "Q1–Q7, 0/0.5/1"
   },
   {
     "stage": "Excluded after quality appraisal",
     "sourceStage": "Excluded after quality appraisal",
-    "count": 3,
-    "basis": "M-0002, M-0013, M-0027",
+    "count": 2,
+    "basis": "M-0013, M-0033",
     "interpretation": "Total < 4 or Q1, Q4 or Q5 = 0"
   },
   {
     "stage": "Studies included from database and archive searches",
     "sourceStage": "Studies included from database and archive searches",
-    "count": 56,
-    "basis": "57 reports passing QA − 1 companion report",
+    "count": 59,
+    "basis": "60 reports passing QA − 1 companion report",
     "interpretation": "Studies in the synthesis; M-0038 merged with M-0444 (FB-01). 2 indexed only in ACL Anthology: M-0782, M-0783"
   },
   {
     "stage": "Citation searching: seeds",
     "sourceStage": "Citation searching: seeds",
-    "count": 61,
-    "basis": "57 reports of included studies (incl. companion M-0038), 2 closest reviews, 2 studies named by the reviewer",
-    "interpretation": "60 indexed in OpenAlex; M-0016 not indexed"
+    "count": 65,
+    "basis": "61 seeds in the first round (57 reports of included studies incl. companion M-0038, 2 closest reviews, 2 studies named by the reviewer) and 4 in the second round (M-0002, M-0027, M-0176, M-0451)",
+    "interpretation": "64 indexed in OpenAlex; M-0016 not indexed; M-0027 indexed without links"
   },
   {
     "stage": "Citation searching: backward links (references)",
     "sourceStage": "Citation searching: backward links (references)",
-    "count": 1092,
-    "basis": "20 queries, filter cited_by + \"emotion\" in title/abstract",
-    "interpretation": "Run 7 Nov 2026"
+    "count": 1122,
+    "basis": "1092 (20 queries, first round) + 30 (3 queries, second round)",
+    "interpretation": "Run 7 Nov 2026 and 29 Nov 2026"
   },
   {
     "stage": "Citation searching: forward links (citing works)",
     "sourceStage": "Citation searching: forward links (citing works)",
-    "count": 358,
-    "basis": "20 queries, filter cites + \"emotion\" in title/abstract",
-    "interpretation": "Run 7 Nov 2026"
+    "count": 377,
+    "basis": "358 (20 queries, first round) + 19 (3 queries, second round)",
+    "interpretation": "Run 7 Nov 2026 and 29 Nov 2026"
   },
   {
     "stage": "Citation searching: records identified",
     "sourceStage": "Citation searching: records identified",
-    "count": 1450,
-    "basis": "1092 + 358",
+    "count": 1499,
+    "basis": "1122 + 377",
     "interpretation": "Citation links before matching"
   },
   {
     "stage": "Citation searching: outside screening window",
     "sourceStage": "Citation searching: outside screening window",
-    "count": 551,
-    "basis": "Publication year before 2021",
+    "count": 569,
+    "basis": "551 + 18; publication year before 2021",
     "interpretation": "Removed before screening"
   },
   {
     "stage": "Citation searching: duplicate links",
     "sourceStage": "Citation searching: duplicate links",
     "count": 197,
-    "basis": "Same work reached from several seed batches",
+    "basis": "197 + 0",
     "interpretation": "Removed before screening"
   },
   {
     "stage": "Citation searching: already identified",
     "sourceStage": "Citation searching: already identified",
-    "count": 75,
-    "basis": "Seed report or record already in the database register",
+    "count": 80,
+    "basis": "75 + 5; seed report or record already in a register",
     "interpretation": "Removed before screening"
   },
   {
     "stage": "Citation searching: preprints or non-reports",
     "sourceStage": "Citation searching: preprints or non-reports",
-    "count": 13,
-    "basis": "arXiv, SSRN, Research Square and dataset deposits",
+    "count": 17,
+    "basis": "13 + 4; arXiv, SSRN, Research Square and dataset deposits",
     "interpretation": "Document-type criterion"
   },
   {
     "stage": "Citation searching: records screened",
     "sourceStage": "Citation searching: records screened",
-    "count": 614,
-    "basis": "1450 − 551 − 197 − 75 − 13",
+    "count": 636,
+    "basis": "1499 − 569 − 197 − 80 − 17 (614 + 22)",
     "interpretation": "Title and abstract"
   },
   {
     "stage": "Citation searching: excluded at title/abstract",
     "sourceStage": "Citation searching: excluded at title/abstract",
-    "count": 603,
-    "basis": "Reasons in sheet Citation search",
+    "count": 622,
+    "basis": "603 + 19; reasons in sheet Citation search",
     "interpretation": null
   },
   {
     "stage": "Citation searching: reports sought",
     "sourceStage": "Citation searching: reports sought",
-    "count": 11,
-    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0806, M-0807, M-0808, M-0809, M-0810, M-0811",
+    "count": 14,
+    "basis": "M-0801 to M-0814",
     "interpretation": null
   },
   {
@@ -268,8 +275,8 @@
   {
     "stage": "Citation searching: reports assessed for eligibility",
     "sourceStage": "Citation searching: reports assessed for eligibility",
-    "count": 7,
-    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0806, M-0809",
+    "count": 10,
+    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0806, M-0809, M-0812, M-0813, M-0814",
     "interpretation": null
   },
   {
@@ -282,8 +289,8 @@
   {
     "stage": "Citation searching: eligible reports scored with QA",
     "sourceStage": "Citation searching: eligible reports scored with QA",
-    "count": 6,
-    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0806",
+    "count": 9,
+    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0806, M-0812, M-0813, M-0814",
     "interpretation": null
   },
   {
@@ -296,22 +303,22 @@
   {
     "stage": "Additional reports from citation searching",
     "sourceStage": "Additional reports from citation searching",
-    "count": 5,
-    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805",
+    "count": 8,
+    "basis": "M-0801, M-0802, M-0803, M-0804, M-0805, M-0812, M-0813, M-0814",
     "interpretation": "Included studies identified by citation searching"
   },
   {
     "stage": "Distinct studies included",
     "sourceStage": "Included reports",
-    "count": 61,
-    "basis": "56 + 5",
+    "count": 67,
+    "basis": "59 + 8",
     "interpretation": "Studies in the synthesis (both identification routes)"
   },
   {
     "stage": "Reports of included studies",
     "sourceStage": "Reports of included studies",
-    "count": 62,
-    "basis": "61 studies + 1 companion report",
+    "count": 68,
+    "basis": "67 studies + 1 companion report",
     "interpretation": "M-0038 is the conference version of M-0444"
   }
 ]

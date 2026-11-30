@@ -37,8 +37,9 @@
   },
   {
     "database": "Citation searching (OpenAlex)",
-    "occurrences": 1450,
-    "dateEvidence": "7 November 2026; publication years 2021–2026 applied after retrieval; title/abstract restricted to \"emotion\"",
-    "query": "api.openalex.org/works?filter=cited_by:<seed IDs>,title_and_abstract.search:emotion (backward) and filter=cites:<seed IDs>,title_and_abstract.search:emotion (forward); three seeds per query"
+    "occurrences": 1499,
+    "dateEvidence": "7 and 29 November 2026; 65 seed entries (64 indexed). Years 2021–2026 applied after retrieval; emotion in title or abstract.",
+    "query": "api.openalex.org/works?filter=cited_by:<seed IDs>,title_and_abstract.search:emotion (backward) and filter=cites:<seed IDs>,title_and_abstract.search:emotion (forward); three seeds per query",
+    "sourceNote": "Combined rounds from PRISMA and Citation search; Search log row 11 retains first-round values."
   }
 ]

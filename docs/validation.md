@@ -1,9 +1,9 @@
-# Data and visual validation
+# Validation of the 67-study release
 
-The source of record is `Final_Included_Excluded_Studies_XAI_SER_Final.xlsx`, supported by the current full-text QA workbook and OpenAlex archive.
+Run `npm run validate` to check the committed public data without any third-party Python dependencies. It checks record uniqueness; route and PRISMA arithmetic; eligibility before QA; criterion sums and pass gates; study/report reconciliation; category memberships and chart denominators; 66 paired coding records and 14 agreement measures; numeric figure-citation mappings; all 11 figure assets and download links.
 
-The public data build verifies: 597 database/archive screened + 614 OpenAlex screened = 1,211; 92 sought, 6 not retrieved, 86 assessed, 66 QA-eligible, 62 passing reports, 61 unique studies. The 61-study synthesis yields 34 post-hoc, 24 SHAP, 40 aggregated, 19 localised, 10 acoustic+lexical, 6 fidelity, 4 human, 9 any explanation test. All source-register checks use the revised supplementary snapshot; previously extracted manuscript figures remain unchanged.
+During the rebuild, criterion-level scores were cross-checked between the final and standalone QA workbooks. All 14 κ values and observed agreement were independently recalculated from the recorded pairs; bootstrap bounds were retained from the supplied agreement workbook. The public first/second-coder matrices were checked against the aligned D1–D3 pairs. Original workbook files were read only.
 
-Run `python scripts/validate.py` to verify uniqueness and referenced image/data paths. Exact Figures 1–11 are cropped from the supplied manuscript PDF; interactive charts are recalculated from the 61-study JSON.
+`npm run build` performs TypeScript checking and creates the static GitHub Pages build. The Pages workflow validates public JSON then builds from the lockfile; it does not require the private source workbooks or regenerate figures in CI.
 
-The local environment may not have all npm tarballs available. The GitHub Actions workflow performs `npm ci`, `npm run build` and a data-integrity check on its internet-enabled runner.
+All 11 published vector PDFs were checked byte-for-byte against the corrected source package. Every built data file, figure and download was served successfully over local HTTP. A live browser interaction test could not be completed in this environment; post-deployment browser verification remains pending.

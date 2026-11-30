@@ -60,12 +60,6 @@
     "secondCoder": "Aggregated"
   },
   {
-    "id": "M-0372",
-    "dimension": "D2",
-    "firstCoder": "Unresolved",
-    "secondCoder": "Aggregated"
-  },
-  {
     "id": "M-0533",
     "dimension": "D2",
     "firstCoder": "Unresolved",
@@ -153,12 +147,6 @@
     "id": "M-0311",
     "dimension": "D3",
     "firstCoder": "Indexed features (mapping limited)",
-    "secondCoder": "Acoustic features / descriptors"
-  },
-  {
-    "id": "M-0372",
-    "dimension": "D3",
-    "firstCoder": "Mixed representations across outputs",
     "secondCoder": "Acoustic features / descriptors"
   },
   {
@@ -326,6 +314,24 @@
   {
     "id": "M-0019",
     "dimension": "Evaluation Automated scoring",
+    "firstCoder": "No",
+    "secondCoder": "Yes"
+  },
+  {
+    "id": "M-0451",
+    "dimension": "D1",
+    "firstCoder": "Post-hoc analysis of a trained model",
+    "secondCoder": "Combined: built-in component and post-hoc method"
+  },
+  {
+    "id": "M-0451",
+    "dimension": "D3",
+    "firstCoder": "Acoustic features / descriptors",
+    "secondCoder": "Mixed representations across outputs"
+  },
+  {
+    "id": "M-0451",
+    "dimension": "D4 Model-internal",
     "firstCoder": "No",
     "secondCoder": "Yes"
   }

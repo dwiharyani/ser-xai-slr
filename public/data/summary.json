@@ -1,110 +1,121 @@
 {
   "counts": {
-    "screened": 1211,
+    "screened": 1233,
     "databaseScreened": 597,
-    "citationScreened": 614,
-    "sought": 92,
-    "databaseSought": 81,
-    "citationSought": 11,
-    "notRetrieved": 6,
-    "assessed": 86,
-    "included": 61,
-    "reportsIncluded": 62,
+    "citationScreened": 636,
+    "assessed": 89,
+    "included": 67,
     "companion": 1,
-    "eligible": 66,
-    "passed": 62,
-    "qaFailed": 4,
-    "eligibilityExcluded": 20,
-    "posthoc": 34,
-    "shap": 24,
-    "aggregated": 40,
-    "localised": 19,
-    "lexical": 10,
-    "fidelity": 6,
+    "eligible": 71,
+    "passed": 68,
+    "qaFailed": 3,
+    "eligibilityExcluded": 18,
+    "shap": 28,
+    "posthoc": 40,
+    "aggregated": 43,
+    "localised": 21,
+    "lexical": 12,
+    "acousticAndLexical": 10,
+    "lexicalOnly": 2,
+    "fidelity": 7,
     "human": 4,
-    "anyEvaluation": 9,
-    "pendingScreeningLabels": 0,
+    "anyEvaluation": 10,
     "missingOpenAlexTitles": 453,
+    "databaseSought": 81,
     "databaseNotRetrieved": 2,
-    "citationNotRetrieved": 4,
     "databaseAssessed": 79,
-    "citationAssessed": 7,
-    "databaseEligibilityExcluded": 19,
+    "databaseEligibilityExcluded": 17,
+    "databaseQaFailed": 2,
+    "citationSought": 14,
+    "citationNotRetrieved": 4,
+    "citationAssessed": 10,
     "citationEligibilityExcluded": 1,
-    "databaseQaFailed": 3,
-    "citationQaFailed": 1
+    "citationQaFailed": 1,
+    "sought": 95,
+    "notRetrieved": 6,
+    "reportsIncluded": 68,
+    "citationLinks": 1499,
+    "citationBackward": 1122,
+    "citationForward": 377,
+    "citationSeeds": 65
   },
   "comparison": [
     {
       "metric": "screened",
-      "sourceRegister": 1211,
-      "computed": 1211,
+      "sourceRegister": 1233,
+      "computed": 1233,
       "match": true
     },
     {
       "metric": "assessed",
-      "sourceRegister": 86,
-      "computed": 86,
+      "sourceRegister": 89,
+      "computed": 89,
       "match": true
     },
     {
       "metric": "included",
-      "sourceRegister": 61,
-      "computed": 61,
+      "sourceRegister": 67,
+      "computed": 67,
       "match": true
     },
     {
       "metric": "passed",
-      "sourceRegister": 62,
-      "computed": 62,
+      "sourceRegister": 68,
+      "computed": 68,
       "match": true
     },
     {
-      "metric": "posthoc",
-      "sourceRegister": 34,
-      "computed": 34,
+      "metric": "eligible",
+      "sourceRegister": 71,
+      "computed": 71,
+      "match": true
+    },
+    {
+      "metric": "qaFailed",
+      "sourceRegister": 3,
+      "computed": 3,
+      "match": true
+    },
+    {
+      "metric": "eligibilityExcluded",
+      "sourceRegister": 18,
+      "computed": 18,
+      "match": true
+    },
+    {
+      "metric": "sought",
+      "sourceRegister": 95,
+      "computed": 95,
+      "match": true
+    },
+    {
+      "metric": "notRetrieved",
+      "sourceRegister": 6,
+      "computed": 6,
       "match": true
     },
     {
       "metric": "shap",
-      "sourceRegister": 24,
-      "computed": 24,
-      "match": true
-    },
-    {
-      "metric": "aggregated",
-      "sourceRegister": 40,
-      "computed": 40,
-      "match": true
-    },
-    {
-      "metric": "localised",
-      "sourceRegister": 19,
-      "computed": 19,
+      "sourceRegister": 28,
+      "computed": 28,
       "match": true
     },
     {
       "metric": "lexical",
-      "sourceRegister": 10,
-      "computed": 10,
+      "sourceRegister": 12,
+      "computed": 12,
       "match": true
     },
     {
       "metric": "fidelity",
-      "sourceRegister": 6,
-      "computed": 6,
+      "sourceRegister": 7,
+      "computed": 7,
       "match": true
     },
     {
       "metric": "human",
       "sourceRegister": 4,
       "computed": 4,
-      "match": true
-    },
-    {
-      "metric": "anyEvaluation",
-      "sourceRegister": 9,
-      "computed": 9,
       "match": true
     }
   ],
@@ -114,7 +125,7 @@
       "title": "Publication trends",
       "key": "year",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "2021",
@@ -122,11 +133,11 @@
         },
         {
           "label": "2022",
-          "count": 5
+          "count": 6
         },
         {
           "label": "2023",
-          "count": 6
+          "count": 7
         },
         {
           "label": "2024",
@@ -134,11 +145,11 @@
         },
         {
           "label": "2025",
-          "count": 19
+          "count": 21
         },
         {
           "label": "2026",
-          "count": 19
+          "count": 21
         }
       ]
     },
@@ -147,19 +158,15 @@
       "title": "Publication types",
       "key": "publicationCategory",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Conference paper",
-          "count": 27
+          "count": 34
         },
         {
           "label": "Journal article",
-          "count": 26
-        },
-        {
-          "label": "Not supplied",
-          "count": 8
+          "count": 33
         }
       ]
     },
@@ -168,22 +175,22 @@
       "title": "Explanation methods",
       "key": "methods",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "SHAP",
-          "count": 24
+          "count": 28
         },
         {
           "label": "LIME",
-          "count": 10
-        },
-        {
-          "label": "Attention analysis",
-          "count": 7
+          "count": 14
         },
         {
           "label": "Grad-CAM",
+          "count": 8
+        },
+        {
+          "label": "Attention analysis",
           "count": 7
         },
         {
@@ -251,10 +258,6 @@
           "count": 1
         },
         {
-          "label": "Gradient attribution",
-          "count": 1
-        },
-        {
           "label": "Layer probing",
           "count": 1
         },
@@ -273,11 +276,11 @@
       "title": "Explanation–model relationship",
       "key": "d1",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Post-hoc analysis of a trained model",
-          "count": 34
+          "count": 40
         },
         {
           "label": "Inspection of a built-in model component",
@@ -302,19 +305,19 @@
       "title": "Temporal resolution",
       "key": "d2",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Aggregated",
-          "count": 40
+          "count": 43
         },
         {
           "label": "Localised",
-          "count": 19
+          "count": 21
         },
         {
           "label": "Unresolved",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -323,11 +326,11 @@
       "title": "Explained targets",
       "key": "d3",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Acoustic features / descriptors",
-          "count": 22
+          "count": 25
         },
         {
           "label": "Mixed representations across outputs",
@@ -335,7 +338,7 @@
         },
         {
           "label": "Indexed features (mapping limited)",
-          "count": 6
+          "count": 7
         },
         {
           "label": "Named concepts and cues",
@@ -346,12 +349,12 @@
           "count": 6
         },
         {
-          "label": "Learned representations / model states",
-          "count": 4
+          "label": "Learned frame- or word-level evidence",
+          "count": 5
         },
         {
-          "label": "Learned frame- or word-level evidence",
-          "count": 3
+          "label": "Learned representations / model states",
+          "count": 4
         },
         {
           "label": "Boosted or transformed coordinates",
@@ -364,19 +367,19 @@
       "title": "Explanation method families",
       "key": "d4",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Shapley-value attribution",
-          "count": 24
+          "count": 28
         },
         {
           "label": "Perturbation / surrogate attribution",
-          "count": 19
+          "count": 23
         },
         {
           "label": "Model-internal inspection",
-          "count": 18
+          "count": 19
         },
         {
           "label": "Gradient / propagation attribution",
@@ -393,11 +396,11 @@
       "title": "Explanation evaluation evidence",
       "key": "evaluation",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Direct prediction faithfulness",
-          "count": 6
+          "count": 7
         },
         {
           "label": "Human evaluation of explanations",
@@ -434,27 +437,27 @@
       "title": "Named corpora",
       "key": "datasets",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "RAVDESS",
-          "count": 22
+          "count": 25
         },
         {
           "label": "EmoDB",
-          "count": 20
+          "count": 21
         },
         {
           "label": "IEMOCAP",
-          "count": 16
+          "count": 18
         },
         {
           "label": "SAVEE",
-          "count": 12
+          "count": 13
         },
         {
           "label": "TESS",
-          "count": 11
+          "count": 12
         },
         {
           "label": "CREMA-D",
@@ -462,7 +465,7 @@
         },
         {
           "label": "MELD",
-          "count": 6
+          "count": 8
         },
         {
           "label": "MSP-Podcast",
@@ -502,6 +505,10 @@
         },
         {
           "label": "Author emotional speech corpus (HD, preHD and controls)",
+          "count": 1
+        },
+        {
+          "label": "BESD",
           "count": 1
         },
         {
@@ -557,6 +564,10 @@
           "count": 1
         },
         {
+          "label": "Hindi speech emotion dataset",
+          "count": 1
+        },
+        {
           "label": "JL Corpus",
           "count": 1
         },
@@ -603,15 +614,15 @@
       "title": "Corpus language context",
       "key": "languages",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "English",
-          "count": 46
+          "count": 51
         },
         {
           "label": "German",
-          "count": 20
+          "count": 21
         },
         {
           "label": "Mandarin",
@@ -619,6 +630,10 @@
         },
         {
           "label": "French",
+          "count": 3
+        },
+        {
+          "label": "Urdu",
           "count": 3
         },
         {
@@ -634,11 +649,7 @@
           "count": 2
         },
         {
-          "label": "Not mapped",
-          "count": 2
-        },
-        {
-          "label": "Urdu",
+          "label": "Spanish",
           "count": 2
         },
         {
@@ -651,6 +662,10 @@
         },
         {
           "label": "Bangla",
+          "count": 1
+        },
+        {
+          "label": "Hindi",
           "count": 1
         },
         {
@@ -674,11 +689,11 @@
           "count": 1
         },
         {
-          "label": "Spanish",
+          "label": "Tamil",
           "count": 1
         },
         {
-          "label": "Tamil",
+          "label": "Telugu",
           "count": 1
         }
       ]
@@ -688,19 +703,19 @@
       "title": "Corpus elicitation context",
       "key": "elicitation",
       "multi": true,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Acted (scripted)",
-          "count": 41
+          "count": 46
         },
         {
           "label": "Acted (scripted and improvised)",
-          "count": 16
+          "count": 18
         },
         {
           "label": "Broadcast / film / radio",
-          "count": 9
+          "count": 11
         },
         {
           "label": "Naturalistic (podcast)",
@@ -711,16 +726,12 @@
           "count": 3
         },
         {
-          "label": "Not mapped",
-          "count": 2
-        },
-        {
           "label": "Not specified",
-          "count": 2
+          "count": 3
         },
         {
           "label": "Spontaneous (talk shows)",
-          "count": 2
+          "count": 3
         },
         {
           "label": "Acted and synthetic voices",
@@ -731,7 +742,7 @@
           "count": 1
         },
         {
-          "label": "Naturalistic (online videos)",
+          "label": "Naturalistic (online video)",
           "count": 1
         },
         {
@@ -749,11 +760,11 @@
       "title": "Explained model architectures",
       "key": "modelGroup",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "CNN / recurrent / neural ensemble",
-          "count": 18
+          "count": 22
         },
         {
           "label": "Tree / classical ML",
@@ -761,11 +772,11 @@
         },
         {
           "label": "Specialised or mixed architecture",
-          "count": 12
+          "count": 15
         },
         {
           "label": "Pretrained encoder / Transformer",
-          "count": 10
+          "count": 9
         },
         {
           "label": "Language or audio-language model",
@@ -778,15 +789,15 @@
       "title": "Explanation delivery",
       "key": "delivery",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
           "label": "Visual (plot, map, table)",
-          "count": 45
+          "count": 50
         },
         {
           "label": "Ranked list or prose",
-          "count": 7
+          "count": 8
         },
         {
           "label": "Verbal (text, cue phrases)",
@@ -803,35 +814,59 @@
       "title": "Speech information explained",
       "key": "speechInformation",
       "multi": false,
-      "denominator": 61,
+      "denominator": 67,
       "bars": [
         {
-          "label": "Acoustic only",
-          "count": 51
+          "label": "Acoustic",
+          "count": 55
         },
         {
           "label": "Acoustic and lexical",
           "count": 10
+        },
+        {
+          "label": "Lexical",
+          "count": 2
         }
       ]
     }
   ],
   "issues": [
     {
-      "kind": "OpenAlex metadata limitation",
-      "id": "Citation screening",
-      "detail": "453 of 614 archived citation records have no recorded title, and the export does not retain abstracts. Their historical decisions cannot be independently audited from this snapshot."
+      "kind": "QA summary total",
+      "id": "M-0016",
+      "detail": "Eligibility: 7; criterion-level QA: 6.5. Public total uses Q1–Q7."
     },
     {
-      "kind": "Screening provenance",
-      "id": "Database records",
-      "detail": "597 database-and-archive screening records use the final register; public web exports exclude full abstracts for redistribution reasons. The source workbook retains their metadata."
+      "kind": "QA summary total",
+      "id": "M-0106",
+      "detail": "Eligibility: 6.5; criterion-level QA: 6.0. Public total uses Q1–Q7."
+    },
+    {
+      "kind": "Citation metadata",
+      "id": "Citation screening",
+      "detail": "453 of 636 screened citation records have no title recorded. Abstracts are absent from the citation archive. Historical decisions are retained without inventing missing metadata."
+    },
+    {
+      "kind": "Source reconciliation",
+      "id": "Citation search row 22; Search log row 11",
+      "detail": "These source rows retain first-round values (5 included studies; 1,450 links). Current eligibility, PRISMA and record-level citation rows establish 8 included citation studies and 1,499 links across 7 and 29 November 2026. Public totals use those current rows."
+    },
+    {
+      "kind": "Source packages",
+      "id": "67-study manuscript and supplementary data",
+      "detail": "The corrected XAI_SER_Manuscript_Source_67_Studies.zip and XAI_SER_Supplementary_Data_67_Studies.zip are the authoritative release packages."
     },
     {
       "kind": "Study versus report",
-      "id": "Companion",
-      "detail": "62 passing reports represent 61 distinct studies. Companion M-0038 is merged with its journal extension and excluded from study-level counts."
+      "id": "M-0038 / M-0444",
+      "detail": "68 passing reports represent 67 studies. Companion M-0038 is merged with M-0444 in study-level synthesis."
+    },
+    {
+      "kind": "Agreement denominator",
+      "id": "M-0814",
+      "detail": "67 studies are synthesized; 66 have paired independent coding in the supplied files. M-0814 is absent from the paired coding set."
     }
   ],
-  "snapshot": "2026-11-17"
+  "snapshot": "2026-11-30"
 }

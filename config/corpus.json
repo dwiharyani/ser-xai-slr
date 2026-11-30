@@ -7,10 +7,6 @@
     "English",
     "Acted (scripted)"
   ],
-  "RAVNESS (as printed)": [
-    "English",
-    "Acted (scripted)"
-  ],
   "TESS": [
     "English",
     "Acted (scripted)"
@@ -43,7 +39,7 @@
     "English; Italian; Spanish",
     "Broadcast / film / radio"
   ],
-  "eNTERFACE’05": [
+  "eNTERFACE\u201905": [
     "English",
     "Induced"
   ],
@@ -147,16 +143,28 @@
     "Urdu",
     "Spontaneous (talk shows)"
   ],
-  "author recordings (named only)": [
-    "Not established",
-    "Not specified"
-  ],
   "CMU-MOSEI": [
     "English",
-    "Naturalistic (online videos)"
+    "Naturalistic (online video)"
   ],
   "M3ED": [
     "Mandarin",
     "Broadcast / film / radio"
+  ],
+  "Spanish TV debate corpus": [
+    "Spanish",
+    "Spontaneous (talk shows)"
+  ],
+  "SEMOUR+": [
+    "Urdu",
+    "Acted (scripted)"
+  ],
+  "BESD": [
+    "Telugu",
+    "Not specified"
+  ],
+  "Hindi speech emotion dataset": [
+    "Hindi",
+    "Not specified"
   ]
 }
